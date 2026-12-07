@@ -13,7 +13,7 @@ description: 买 AI 服务前查模真真（mozhenzhen.com）：查中转站真�
 - 协议：`2025-06-18` / `2025-03-26` / `2024-11-05`；`GET` 返回 JSON 工具清单；JSON-RPC batch 单次 ≤ 3 条；字符串参数 ≤ 100 字。
 - 返回：`result.content[0].text` 为可读中文汇总（带原始链接），`result.structuredContent` 为结构化 JSON。
 
-### 9 个只读工具速查
+### 15 个只读工具速查
 
 | 工具名 | 场景 | 关键入参 | 返回要点 |
 | --- | --- | --- | --- |
@@ -22,16 +22,22 @@ description: 买 AI 服务前查模真真（mozhenzhen.com）：查中转站真�
 | `check_provider_verification` | 查验真记录 | `query`（必填，站名/slug/域名） | 验真通过率、不符次数与最近公开验真报告链接 |
 | `compare_model_prices` | 比模型实付价 | `model`（必填，模型名/slug/model_code）、`limit?`（1–15，默认 8） | 官方参考价、近 30 天验过真中转站实付价（分组、渠道、缓存读写价、折合几折、观察日）；模糊未精中返最多 5 个 `candidates` |
 | `check_price_fairness` | 测我这家贵不贵 | `provider`（必填）、`model`（必填） | 该站现价对比「近 30 天验过真最低价」和「官方价」的结论与替代链接 |
-| `compare_subscription_plans` | 包月/编程套餐比价 | `keyword?`、`domestic_only?`（默认 `false`）、`limit?`（1–20，默认 10） | 月费原价与折算人民币（¥/月）、实测或公开参考额度/限额、国内直购、适用模型与 `/plans/{slug}` 链接 |
+| `compare_subscription_plans` | 包月/编程套餐比价 | `model?`（如 `deepseek-v4.1-flash`）、`keyword?`、`domestic_only?`、`max_price_cny?`（月预算上限）、`monthly_yi?`（目标月用量亿 Token，默认 5）、`cache_percent?`（`0`/`50`/`95`/`99`，默认 95）、`night_only?`、`include_team?`、`sort?`（`score`/`quota`/`unit_price`/`price`）、`limit?`（1–20，默认 10） | 复用官网套餐比价同一套数据与综合分，含按模型换算的每月约可用 Token、每亿成本、是否够用、官方 API 对照与 `/plans/{slug}` 链接 |
 | `list_daily_wool` | 领每日免费额度 | `cycle?`（`day`/`month`/`new`/`limited`）、`api_only?`（默认 `false`）、`limit?`（1–30，默认 12） | 周期、预估价值、可用模型、核实与截止日、官方领取入口、教程与 `/wool/{slug}` 链接 |
 | `list_free_relays` | 找免费公益站 | `keyword?`、`open_only?`（默认 `false`）、`limit?`（1–20，默认 10） | 开放注册状态、可用模型、额度与限制说明及 `/free-relays/{id}` 链接 |
 | `get_daily_updates` | 看降价与避雷 | `days?`（1–7，默认 3）、`kind?`（`all`/`price_drop`/`identity_mismatch`/`stopped`）、`limit?`（1–30，默认 12） | 近期中转站降价、验出身份不符、停运预警 |
+| `search_account_guides` | 搜账号与使用指南 | `keyword?`、`kind?`（`product`/`common`/`playbook`/`block`）、`limit?`（1–20，默认 8） | 优先返回新版品牌手册与通用词条（兼查历史指南），含核心结论、核验日期与 `/guides/{slug}` 链接 |
+| `get_account_guide` | 读单篇使用指南 | `slug`（必填，指南英文短名或产品关键词，自动兼容旧 slug） | 单篇指南的核心结论、套餐档位、路线对比、常见排障与站内原链 / `.md` 链接 |
+| `compare_official_subscription_prices` | 官方订阅各国比价 | `product?`、`plan?`、`region?`（支持中文名或两位国家码）、`channel?`（`web`/`apple_app_store`/`google_play`）、`limit?`（1–20，默认 10） | 近 7 天核实过的各地区官方订阅价与折合人民币最低排行，附 `/ai-accounts/official-prices/{product}/{plan}` 与 `.md` 链接 |
+| `compare_gift_card_prices` | 全球礼品卡比价 | `brand?`（`apple`/`google_play`）、`region?`、`denomination?`、`limit?`（1–20，默认 10） | 官方直充与第三方在售礼品卡面值、实付价、折合人民币与支持支付方式，附 `/ai-accounts/gift-cards/{brand}/{region}` 与 `.md` 链接 |
+| `get_relay_market_prices` | 中转市场行情 | `brand?`（如 `claude`/`openai`/`gemini`）、`model?`、`limit?`（1–20，默认 12） | 各渠道中位数相对官方价折扣、近 7 天涨跌与在卖站数（至少 5 家在售），附 `/relay-market/{brand}` 与 `.md` 链接 |
+| `search_account_market` | 搜买号商品与店铺 | `kind?`（`products`/`providers`）、`brand?`、`keyword?`、`buy_method?`（`own`/`ready`/`seat`/`shared`）、`limit?`（1–15，默认 8） | 公开在售 AI 账号/代充商品（含价格与质保达标标识）或公开账号服务商档案链接 |
 
 ### 推荐组合工作流
 
 1. **买中转站前核查**：`get_provider_detail`（未定站点先 `search_providers` 筛 `operating: "active"`）+ `check_provider_verification` + `get_daily_updates`（`kind: "identity_mismatch"` 或 `"stopped"`）。
 2. **挑便宜真站 / 测贵不贵**：`compare_model_prices`（若返 `candidates`，改用精确 `slug`/`model_code` 重查）；已知用户当前站名与模型时，直接调 `check_price_fairness`。
-3. **找免费额度与套餐**：先 `list_daily_wool`（需 API 加 `api_only: true`）和 `list_free_relays`（可加 `open_only: true`）；重度编程按月用调 `compare_subscription_plans`。
+3. **找免费额度与套餐**：先 `list_daily_wool`（需 API 加 `api_only: true`）和 `list_free_relays`（可加 `open_only: true`）；重度编程按月用调 `compare_subscription_plans`（可传 `model`、`max_price_cny`、`monthly_yi`、`domestic_only` 按官网同一套换算与综合分筛选）。
 
 ## 方式二：未安装 MCP 时的回退
 
@@ -42,7 +48,7 @@ description: 买 AI 服务前查模真真（mozhenzhen.com）：查中转站真�
 ```
 
 - **只能读网页**：直接读取只读 Markdown 伴生页与全站索引：
-  - `https://mozhenzhen.com/models/{slug}.md`（模型）、`/providers/{slug}.md`（中转站）、`/plans/{slug}.md`（套餐）、`/wool/{slug}.md`（羊毛）
+  - `https://mozhenzhen.com/models/{slug}.md`（模型）、`/providers/{slug}.md`（中转站）、`/relay-market/{brand}.md`（中转行情）、`/software/{slug}.md`（AI 软件）、`/plans/{slug}.md`（套餐）、`/wool/{slug}.md`（羊毛）、`/guides/{slug}.md`（使用指南）、`/ai-accounts/providers/{id}.md`（账号店铺）、`/ai-accounts/official-prices/{product}/{plan}.md`（官方订阅比价）、`/ai-accounts/gift-cards/{brand}/{region}.md`（礼品卡比价）
   - `https://mozhenzhen.com/llms-full.txt`（全站索引）、`https://mozhenzhen.com/llms.txt`（简版目录）
 
 ## 回答必须遵守的模真真口径
