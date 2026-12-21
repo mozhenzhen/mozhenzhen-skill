@@ -1,6 +1,6 @@
 ---
 name: mozhenzhen
-description: 买 AI 服务前查模真真（mozhenzhen.com）：查中转站真假验真与避雷、比模型官方价与中转实付价、测当前中转站贵不贵、挑包月与编程套餐、查每日免费额度与公益站。Use when verifying an AI API relay/proxy (中转站), checking verification pass rates or downtime/scam alerts, comparing official vs relay model prices, checking price fairness, comparing AI subscriptions, or finding free AI credits and public relays on 模真真.
+description: 买 AI 服务前查模真真（mozhenzhen.com）：查中转站真假验真与避雷、比模型官方价与中转实付价、测当前中转站贵不贵、挑包月与编程套餐、查每日免费额度与公益站，以及查全国 OPC 一人公司政策算力券、OPC 园区、大厂云扶持额度、实时创业工具箱、创业资质模板与多题材 AI 创业实战避坑案例。Use when verifying an AI API relay/proxy (中转站), checking verification pass rates or downtime/scam alerts, comparing official vs relay model prices, checking price fairness, comparing AI subscriptions, finding free AI credits and public relays, or researching Chinese OPC one-person-company subsidies/compute vouchers, OPC parks, cloud startup credit grants, live startup AI toolbox, startup compliance guides/checklists, and grounded AI entrepreneurship case studies on 模真真.
 ---
 
 # 模真真 AI 助手技能
@@ -13,7 +13,7 @@ description: 买 AI 服务前查模真真（mozhenzhen.com）：查中转站真�
 - 协议：`2025-06-18` / `2025-03-26` / `2024-11-05`；`GET` 返回 JSON 工具清单；JSON-RPC batch 单次 ≤ 3 条；字符串参数 ≤ 100 字。
 - 返回：`result.content[0].text` 为可读中文汇总（带原始链接），`result.structuredContent` 为结构化 JSON。
 
-### 15 个只读工具速查
+### 21 个只读工具速查
 
 | 工具名 | 场景 | 关键入参 | 返回要点 |
 | --- | --- | --- | --- |
@@ -32,12 +32,20 @@ description: 买 AI 服务前查模真真（mozhenzhen.com）：查中转站真�
 | `compare_gift_card_prices` | 全球礼品卡比价 | `brand?`（`apple`/`google_play`）、`region?`、`denomination?`、`limit?`（1–20，默认 10） | 官方直充与第三方在售礼品卡面值、实付价、折合人民币与支持支付方式，附 `/ai-accounts/gift-cards/{brand}/{region}` 与 `.md` 链接 |
 | `get_relay_market_prices` | 中转市场行情 | `brand?`（如 `claude`/`openai`/`gemini`）、`model?`、`limit?`（1–20，默认 12） | 各渠道中位数相对官方价折扣、近 7 天涨跌与在卖站数（至少 5 家在售），附 `/relay-market/{brand}` 与 `.md` 链接 |
 | `search_account_market` | 搜买号商品与店铺 | `kind?`（`products`/`providers`）、`brand?`、`keyword?`、`buy_method?`（`own`/`ready`/`seat`/`shared`）、`limit?`（1–15，默认 8） | 公开在售 AI 账号/代充商品（含价格与质保达标标识）或公开账号服务商档案链接 |
+| `search_opc_policies` | 查全国 OPC 政策与算力券 | `city?`、`policy_type?`（`compute_voucher`/`opc_support`/`rent_subsidy`/`tax_benefit` 等）、`keyword?`、`verified_only?`、`compare_cities?`（如 `北京,杭州,武汉`）、`limit?`（1–20） | 各地在期 OPC 扶持与算力券/Token券（默认聚焦正式细则政策，兼可查动态通知）、多城横向对比、官方正文原文、官方附件与 `/startup/policies/{slug}` 链接 |
+| `search_opc_parks` | 查全国 OPC 园区与口碑 | `city?`、`keyword?`、`gov_only?`、`supports_desk_registration?`、`limit?`（1–20） | 全国 OPC 园区免租工位、工位注册支持、算力配套、精准坐标位置、真实入驻口碑分与 `/startup/parks/{slug}` 链接 |
+| `search_startup_cloud_credits` | 查大厂创业云扶持额度 | `region?`（`cn_domestic`/`global`）、`category?`（`cloud_compute`/`ai_model`/`infra_db`/`dev_collab`）、`self_funded_only?`、`keyword?`、`limit?`（1–20） | 国内外官方云算力与模型 API 创业扶持计划（含免股权最高额度、自筹直申门槛、实操避坑与官方申请入口），附 `/startup/resources#credit-{slug}` 链接 |
+| `search_startup_toolbox` | 查实时 AI 创业工具箱 | `scene?`（`coding`/`multimodal`/`automation`/`knowledge`/`infra`/`apps`）、`open_source_only?`、`free_only?`、`keyword?`、`limit?`（1–12） | 实时直连模真真 6,800+ 款公开 AI 软件库，按 6 大独立开发/一人公司场景筛选最新高分工具、开源替代与免费方案，附 `/software/{slug}` 详情链接 |
+| `get_compliance_guide` | 查 19 篇创业资质办理、模板与防割避坑 | `topic?`（如 `软著`/`算力券`/`备案`/`ICP许可`/`等保`/`出海收款`/`开源协议`）、`stage?`（`setup`/`launch`/`license`/`ip`/`subsidy`/`ai_legal`）、`scenario?`、`category?` | 官方规费 vs 中介常见价对比、自助难度、周期、分步流程、材料清单、可复制实操自检模板、核心城市网办入口差异、高频退件原因与 `/startup/compliance/{slug}` 链接 |
+| `search_startup_cases` | 查 AI 创业实战、降本工程与避坑案例 | `topic?`（`monetize`/`delivery`/`risk`）、`keyword?`、`limit?`（1–15） | 聚合模真真站内「独立变现 · AI 搞钱」「降本与工程实操」「风控与避坑警示」一线真实文章与复盘，附 `/news/{slug}` 原文链接 |
 
 ### 推荐组合工作流
 
 1. **买中转站前核查**：`get_provider_detail`（未定站点先 `search_providers` 筛 `operating: "active"`）+ `check_provider_verification` + `get_daily_updates`（`kind: "identity_mismatch"` 或 `"stopped"`）。
 2. **挑便宜真站 / 测贵不贵**：`compare_model_prices`（若返 `candidates`，改用精确 `slug`/`model_code` 重查）；已知用户当前站名与模型时，直接调 `check_price_fairness`。
 3. **找免费额度与套餐**：先 `list_daily_wool`（需 API 加 `api_only: true`）和 `list_free_relays`（可加 `open_only: true`）；重度编程按月用调 `compare_subscription_plans`（可传 `model`、`max_price_cny`、`monthly_yi`、`domestic_only` 按官网同一套换算与综合分筛选）。
+4. **AI 一人公司（OPC）选城、拿算力券与办资质**：先 `search_opc_policies`（可传 `compare_cities: "北京,杭州,武汉"` 横比，或按 `city` + `policy_type: "compute_voucher"` 查各地算力券官方原文与附件）+ `search_opc_parks` 查免租与工位注册园区 + `get_compliance_guide` 查三流一致开票、软著、备案与税惠避坑模板。
+5. **凑大厂免费算力、配工具栈与看实战复盘**：调 `search_startup_cloud_credits` 查自筹团队能直申的国内外云算力与模型额度，调 `search_startup_toolbox` 按场景筛最新开源/免费 AI 工具，再调 `search_startup_cases` 查变现、降本工程与风控避坑实战复盘。
 
 ## 方式二：未安装 MCP 时的回退
 
