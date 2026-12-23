@@ -2,11 +2,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../../assets/hero-intl-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="../../assets/hero-intl-light.png" />
-    <img alt="Mozhenzhen — Agent Skill Resmi &amp; 22 MCP Baca-Saja Tanpa Kunci" src="../../assets/hero-intl-light.png" width="100%" />
+    <img alt="Mozhenzhen — Agent Skill resmi dan 22 alat MCP hanya-baca tanpa kunci" src="../../assets/hero-intl-light.png" width="100%" />
   </picture>
 </div>
 
-<h3 align="center">Sebelum beli AI, cek Mozhenzhen dulu — Agent Skill Resmi & 22 MCP Publik Baca-Saja Tanpa Kunci</h3>
+<h3 align="center">Sebelum beli AI, cek Mozhenzhen dulu — Agent Skill resmi dan 22 MCP publik hanya-baca tanpa kunci</h3>
 
 <!-- mzz:lang-switcher:start -->
 <p align="center">
@@ -35,63 +35,63 @@
 </p>
 
 <p align="center">
-  <a href="https://mozhenzhen.com/id">Situs Resmi mozhenzhen.com</a> ·
-  <a href="https://github.com/mozhenzhen">Beranda GitHub</a> ·
-  <a href="https://github.com/mozhenzhen/ai-pricing-and-free-quota">Repositori data publik</a> ·
-  <a href="https://github.com/mozhenzhen/mozhenzhen-skill"><strong>Agent Skill & MCP</strong></a> ·
-  <a href="https://github.com/mozhenzhen/mozhenzhen-cli">CLI Verifikasi Baris Perintah</a>
+  <a href="https://mozhenzhen.com/id">Situs resmi mozhenzhen.com</a> ·
+  <a href="https://github.com/mozhenzhen">Halaman GitHub</a> ·
+  <a href="https://github.com/mozhenzhen/ai-pricing-and-free-quota">Repositori data perbandingan harga publik</a> ·
+  <a href="https://github.com/mozhenzhen/mozhenzhen-skill"><strong>Agent Skill dan MCP</strong></a> ·
+  <a href="https://github.com/mozhenzhen/mozhenzhen-cli">CLI uji keaslian model</a>
 </p>
 
 ---
 
-Repositori akses Agent Skill resmi (`SKILL.md`) dan MCP publik baca-saja yang dikelola oleh **[Mozhenzhen](https://mozhenzhen.com/id)**. Setelah terpasang, asisten pemrograman atau AI obrolan Anda dapat langsung melakukan kueri data publik Mozhenzhen tanpa pendaftaran, tanpa login, dan tidak pernah meminta API Key. Setiap kesimpulan disertai tautan halaman asli `mozhenzhen.com` yang dapat diverifikasi.
+**[Mozhenzhen](https://mozhenzhen.com/id)** adalah repositori integrasi Agent Skill (`SKILL.md`) dan MCP publik hanya-baca yang dikelola resmi. Setelah dipasang, asisten coding atau AI chat Anda dapat langsung menanyakan data publik Mozhenzhen, tanpa pendaftaran, tanpa login, dan sama sekali tidak meminta API Key; setiap kesimpulan menyertakan tautan halaman asli `mozhenzhen.com` yang dapat diverifikasi.
 
-> **Posisi Netral**: Gratis untuk pengguna · Tidak menjual layanan AI sendiri · Peringkat tidak berbayar · Sumber dapat diverifikasi
+> **Posisi netral**: Gratis untuk pengguna · Tidak menjual layanan AI sendiri · Peringkat tidak dapat dibeli · Sumber dapat diverifikasi
 
 ---
 
-## Pahami dalam 3 Detik: Apa yang Langsung Bisa Dicek AI Setelah Terpasang
+## Pahami dalam 3 detik: apa yang bisa langsung dicek AI untuk Anda setelah dipasang
 
-| Uji Keaslian & Perbandingan Penyedia API | Paket & Langganan Resmi Global | Kuota Gratis Harian & Relay Gratis | Startup AI & Dukungan Komputasi |
+| Uji keaslian model dan perbandingan Penyedia API | Paket dan Langganan resmi global | Kuota gratis harian dan Relay gratis | Startup AI dan dukungan komputasi |
 | :--- | :--- | :--- | :--- |
-| Mencakup **10,900+** Penyedia API dan **1,300+** profil model publik. Periksa catatan uji keaslian 30 hari terakhir, harga resmi vs harga bayar aktual dan harga cache Penyedia API, untuk menilai apakah saluran saat ini terlalu mahal. | Membandingkan **141** paket bulanan dan paket pemrograman yang tersedia (dihitung berdasarkan anggaran, pemakaian bulanan, serta rasio cache hit 0%/50%/95%/99%), serta membandingkan harga Langganan resmi dan Gift Card di berbagai wilayah global. | Mengambil secara real-time **124** kuota AI gratis resmi dan **102** Relay gratis, lengkap dengan siklus pembaruan, model yang tersedia, tanggal verifikasi dan kedaluwarsa, serta tautan klaim resmi. | Mencakup **30** program kuota cloud startup tanpa ekuitas dari perusahaan teknologi besar, **6,900+** kotak perkakas Aplikasi AI, **22** panduan pengurusan kualifikasi startup, kawasan kebijakan OPC nasional, serta kalkulator biaya tahun pertama. |
+| Mencakup **10,900+** Penyedia API dan **1,300+** arsip model publik. Periksa catatan uji keaslian 30 hari terakhir, harga resmi vs harga aktual Penyedia API dan harga cache, untuk menilai apakah channel saat ini terlalu mahal. | Bandingkan **141** paket bulanan dan paket coding yang dijual (dihitung berdasarkan anggaran, pemakaian bulanan, dan rasio cache hit 0%/50%/95%/99%), serta bandingkan harga Langganan resmi dan Gift Card di berbagai region global. | Ambil secara real-time **124** kuota AI gratis resmi dan **102** Relay gratis, lengkap dengan siklus pembaruan, model yang tersedia, tanggal verifikasi dan tenggat, serta tautan klaim resmi. | Mencakup **30** kredit cloud startup tanpa ekuitas dari perusahaan besar, **6,900+** Aplikasi AI dalam toolbox, **22** panduan pengurusan kualifikasi startup, kawasan kebijakan OPC nasional, dan kalkulator biaya tahun pertama. |
 
 ---
 
-## Mulai Cepat dalam Satu Langkah
+## Mulai dalam satu langkah
 
-### Cara 1: Instal Agent Skill Resmi (Direkomendasikan untuk Asisten Pemrograman)
+### Cara 1: Pasang Agent Skill resmi (direkomendasikan untuk asisten coding)
 
-Berlaku untuk Claude Code, Cursor, Codex, OpenClaw, Windsurf, Antigravity, dan klien lain yang mendukung standar Agent Skills:
+Cocok untuk klien yang mendukung standar Agent Skills seperti Claude Code, Cursor, Codex, OpenClaw, Windsurf, Antigravity, dan lainnya:
 
 ```bash
 npx skills add mozhenzhen/mozhenzhen-skill
 ```
 
-### Cara 2: Hubungkan Langsung ke MCP Baca-Saja Tanpa Kunci (Streamable HTTP)
+### Cara 2: Koneksi langsung ke MCP hanya-baca tanpa kunci (Streamable HTTP)
 
-Dengan MCP, Asisten AI Anda dapat otomatis melakukan kueri publik secara real-time dalam percakapan tanpa memerlukan kunci autentikasi apa pun:
+Dengan MCP, Asisten AI Anda dapat otomatis melakukan kueri publik real-time dalam percakapan, tanpa kunci autentikasi apa pun:
 
-- **Endpoint Baca-Saja Publik**: `https://mozhenzhen.com/api/mzz/mcp`
-- **Panduan Grafis & Uji Coba Online Tanpa Instalasi**: <https://mozhenzhen.com/id/ai-assistant>
+- **Endpoint publik hanya-baca**: `https://mozhenzhen.com/api/mzz/mcp`
+- **Panduan grafis dan uji coba online tanpa instalasi**: <https://mozhenzhen.com/id/ai-assistant>
 
 ---
 
-## Konfigurasi Integrasi Klien Populer (Salin & Pakai)
+## Konfigurasi koneksi klien populer (salin langsung pakai)
 
 ### Claude Code
 
 ```bash
-# 1. 安装 Agent Skill（或手动写入 ~/.claude/skills/mozhenzhen/SKILL.md）
+# 1. Pasang Agent Skill (atau tulis manual ke ~/.claude/skills/mozhenzhen/SKILL.md)
 npx skills add mozhenzhen/mozhenzhen-skill
 
-# 2. 添加免密钥只读 MCP 服务器
+# 2. Tambahkan server MCP hanya-baca tanpa kunci
 claude mcp add --transport http mozhenzhen https://mozhenzhen.com/api/mzz/mcp
 ```
 
 ### Cursor
 
-Jalankan `npx skills add mozhenzhen/mozhenzhen-skill` terlebih dahulu, lalu tambahkan di **Settings > Tools & MCP** pada Cursor (atau `.cursor/mcp.json` proyek):
+Jalankan `npx skills add mozhenzhen/mozhenzhen-skill` terlebih dahulu, lalu tambahkan di **Settings > Tools & MCP** Cursor (atau `.cursor/mcp.json` proyek):
 
 ```json
 {
@@ -106,10 +106,10 @@ Jalankan `npx skills add mozhenzhen/mozhenzhen-skill` terlebih dahulu, lalu tamb
 ### Codex
 
 ```bash
-# 1. 安装 Agent Skill（也可 curl 下载至 ~/.codex/skills/mozhenzhen/SKILL.md）
+# 1. Pasang Agent Skill (bisa juga unduh dengan curl ke ~/.codex/skills/mozhenzhen/SKILL.md)
 npx skills add mozhenzhen/mozhenzhen-skill
 
-# 2. 添加免密钥只读 MCP 服务器
+# 2. Tambahkan server MCP hanya-baca tanpa kunci
 codex mcp add mozhenzhen --url https://mozhenzhen.com/api/mzz/mcp
 ```
 
@@ -123,19 +123,19 @@ url = "https://mozhenzhen.com/api/mzz/mcp"
 ### OpenClaw
 
 ```bash
-# 方式 A：通过标准 Skills CLI 安装
+# Cara A: Pasang melalui Skills CLI standar
 npx skills add mozhenzhen/mozhenzhen-skill
 
-# 方式 B：直接从官网源写入本地技能目录
+# Cara B: Tulis langsung dari sumber situs resmi ke direktori skill lokal
 mkdir -p ~/.openclaw/skills/mozhenzhen && curl -fsSL https://mozhenzhen.com/SKILL.md -o ~/.openclaw/skills/mozhenzhen/SKILL.md
 ```
 
-Jika plugin klien MCP diaktifkan di OpenClaw, cukup arahkan endpoint Streamable HTTP jarak jauh ke `https://mozhenzhen.com/api/mzz/mcp` (tidak perlu mengisi header autentikasi).
+Jika Anda mengaktifkan plugin klien MCP di OpenClaw, cukup arahkan endpoint Streamable HTTP remote ke `https://mozhenzhen.com/api/mzz/mcp` (tanpa perlu mengisi header autentikasi).
 
 <details>
-<summary>Klien Lainnya (Cherry Studio / Streamable HTTP Umum / AI Obrolan Harian / Fallback Tanpa MCP)</summary>
+<summary>Klien lain (Cherry Studio / Streamable HTTP umum / AI chat sehari-hari / fallback tanpa MCP)</summary>
 
-#### 1. Cherry Studio & Klien MCP Streamable HTTP Umum
+#### 1. Cherry Studio dan klien MCP Streamable HTTP umum
 
 Di pengaturan MCP klien, pilih tipe **Streamable HTTP**, masukkan alamat `https://mozhenzhen.com/api/mzz/mcp`, tanpa perlu mengisi kunci. Klien yang mendukung impor JSON dapat langsung menggunakan:
 
@@ -149,25 +149,25 @@ Di pengaturan MCP klien, pilih tipe **Streamable HTTP**, masukkan alamat `https:
 }
 ```
 
-#### 2. AI Obrolan Harian (ChatGPT / Kimi / Doubao / Claude, dll.)
+#### 2. AI chat sehari-hari (ChatGPT / Kimi / Doubao / Claude, dll.)
 
-Unduh [`https://mozhenzhen.com/SKILL.md`](https://mozhenzhen.com/SKILL.md) (atau [`skills/mozhenzhen/SKILL.md`](../../skills/mozhenzhen/SKILL.md) di repositori ini) lalu unggah ke jendela obrolan, atau langsung kirimkan prompt panduan berikut ke AI yang mendukung akses internet:
+Unduh [`https://mozhenzhen.com/SKILL.md`](https://mozhenzhen.com/SKILL.md) (atau [`skills/mozhenzhen/SKILL.md`](../../skills/mozhenzhen/SKILL.md) dari repositori ini) lalu unggah ke jendela percakapan, atau kirim langsung teks panduan berikut ke AI yang mendukung koneksi internet:
 
-> Silakan baca panduan penggunaan di `https://mozhenzhen.com/SKILL.md` terlebih dahulu. Ke depannya, setiap kali saya bertanya tentang keaslian Penyedia API AI, harga model, paket bulanan, perbandingan harga Langganan resmi, kuota AI gratis, atau dukungan cloud startup dari perusahaan teknologi besar, bantu saya memeriksa data publik Mozhenzhen sesuai panduan ini dan sertakan tautan halaman asli situs resmi setelah setiap kesimpulan.
+> Silakan baca dulu petunjuk penggunaan di `https://mozhenzhen.com/SKILL.md`. Nanti saat saya bertanya tentang keaslian Penyedia API, harga model, paket bulanan, perbandingan Langganan resmi, Kuota AI Gratis, atau dukungan cloud startup dari perusahaan besar, bantu saya mengecek data publik Mozhenzhen sesuai petunjuk ini, dan sertakan tautan halaman asli situs resmi di setiap kesimpulan.
 
-#### 3. Unduh Manual Skill & Fallback HTTP / Markdown Tanpa MCP
+#### 3. Unduh Skill manual dan fallback HTTP / Markdown tanpa MCP
 
 ```bash
-# 手动下载到 Claude Code（Codex 将 .claude 替换为 .codex）
+# Unduh manual ke Claude Code (untuk Codex, ganti .claude dengan .codex)
 mkdir -p ~/.claude/skills/mozhenzhen && curl -fsSL https://mozhenzhen.com/SKILL.md -o ~/.claude/skills/mozhenzhen/SKILL.md
 
-# 未装 MCP 时可直接通过 JSON-RPC HTTP 试跑（单次 batch 上限 3 条）
+# Jika MCP belum terpasang, bisa langsung uji via JSON-RPC HTTP (maksimal 3 item per batch)
 curl -fsSL -X POST https://mozhenzhen.com/api/mzz/mcp \
   -H "Content-Type: application/json" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"compare_model_prices","arguments":{"model":"claude-opus-4-6","limit":5}}}'
 ```
 
-Jika klien hanya mendukung pembacaan halaman web, Anda juga dapat langsung mengakses halaman pendamping Markdown teks biasa dan indeks seluruh situs:
+Jika klien hanya mendukung pembacaan halaman web, Anda juga dapat langsung mengakses halaman Markdown teks biasa pendamping dan indeks seluruh situs:
 
 - Dokumen pendamping halaman entitas: `/models/{slug}.md`, `/providers/{slug}.md`, `/relay-market/{brand}.md`, `/software/{slug}.md`, `/plans/{slug}.md`, `/wool/{slug}.md`, `/guides/{slug}.md`, `/ai-accounts/providers/{id}.md`, `/ai-accounts/official-prices/{product}/{plan}.md`, `/ai-accounts/gift-cards/{brand}/{region}.md`
 - Indeks situs: `https://mozhenzhen.com/llms.txt` dan `https://mozhenzhen.com/llms-full.txt`
@@ -176,104 +176,104 @@ Jika klien hanya mendukung pembacaan halaman web, Anda juga dapat langsung menga
 
 ---
 
-## Cara Kerja
+## Cara kerja
 
 ```mermaid
 flowchart LR
-    A["Asisten AI Anda<br/>Claude Code / Cursor / Codex / OpenClaw"] --> B["Panduan Skill SKILL.md<br/>Alur kueri & batasan metrik objektif"]
-    A --> C["Endpoint MCP Tanpa Kunci<br/>POST /api/mzz/mcp"]
-    B -. 引导按场景组合调用 .-> C
-    C --> D["Replika Baca-Saja Publik Mozhenzhen<br/>22 alat (15 inti + 7 startup)"]
-    D --> E["Hasil Terstruktur & Tautan Asli<br/>https://mozhenzhen.com/..."]
+    A["Asisten AI Anda<br/>Claude Code / Cursor / Codex / OpenClaw"] --> B["Deskripsi skill SKILL.md<br/>Alur kerja kueri dan batasan standar objektif"]
+    A --> C["Endpoint MCP tanpa kunci<br/>POST /api/mzz/mcp"]
+    B -.->|"Panduan kombinasi panggilan sesuai skenario"| C
+    C --> D["Replika hanya-baca publik Mozhenzhen<br/>22 alat (15 inti + 7 startup)"]
+    D --> E["Hasil terstruktur dan tautan halaman asli<br/>https://mozhenzhen.com/..."]
 ```
 
 ---
 ## Daftar 22 Alat MCP Read-Only Tanpa Kunci
 
-Saat ini tersedia **22 alat read-only** untuk publik (versi protokol `2025-06-18` / `2025-03-26` / `2024-11-05`, `GET https://mozhenzhen.com/api/mzz/mcp` dapat langsung menarik daftar JSON real-time):
+Saat ini tersedia secara publik **22 alat read-only** (versi protokol `2025-06-18` / `2025-03-26` / `2024-11-05`, `GET https://mozhenzhen.com/api/mzz/mcp` dapat langsung menarik daftar JSON real-time):
 
-| Grup | Jumlah | Ringkasan Cakupan |
+| Grup | Jumlah | Ringkasan cakupan |
 | :--- | :---: | :--- |
-| **Alat Evaluasi Inti & Perbandingan Harga** | **15 alat** | Penyaringan/profil/uji keaslian penyedia API, perbandingan harga bayar riil model, cek mandiri kewajaran harga, indeks pasar relay, perbandingan paket bulanan & coding, perbandingan langganan resmi & gift card global, kuota gratis harian, relay gratis, peringatan penurunan harga & penghindaran risiko terbaru, akun & panduan penggunaan |
-| **Alat Startup AI & Sumber Daya Komputasi** | **7 alat** | Perbandingan kebijakan OPC & voucher komputasi lintas kota di seluruh negeri, kawasan OPC & meja kerja bebas sewa, 30 kuota cloud startup tanpa ekuitas dari perusahaan teknologi besar, kotak alat 6.900+ aplikasi AI, 22 panduan izin usaha startup, studi kasus praktis startup AI, kalkulator biaya tahun pertama & penghematan |
+| **Alat evaluasi inti dan perbandingan harga** | **15 item** | Penyaringan/profil/uji keaslian Penyedia API, perbandingan harga aktual model, uji mandiri mahal atau tidak, indeks pasar Penyedia API, perbandingan paket bulanan dan paket coding, perbandingan Langganan resmi dan Gift Card global, kuota gratis harian, Relay gratis, penurunan harga dan peringatan risiko terkini, akun dan Panduan AI |
+| **Alat Startup AI dan sumber daya komputasi** | **7 item** | Perbandingan lintas kota kebijakan OPC nasional dan voucher komputasi, taman OPC dan workstation bebas sewa, 30 kredit cloud startup tanpa ekuitas dari perusahaan besar, kotak alat 6.900+ Aplikasi AI, 22 panduan kualifikasi startup, studi kasus nyata Startup AI, kalkulator biaya tahun pertama dan penghematan |
 
 <details>
-<summary>Buka untuk melihat: Evaluasi Inti, Perbandingan Harga, Kuota Gratis & Panduan Penggunaan (15 alat)</summary>
+<summary>Perluas untuk melihat: evaluasi inti, perbandingan harga, kuota gratis, dan panduan penggunaan (15 item)</summary>
 
-| Nama Alat | Skenario Penggunaan | Parameter Utama | Poin Output |
+| Nama alat | Skenario penggunaan | Parameter kunci | Poin yang dikembalikan |
 | :--- | :--- | :--- | :--- |
-| `search_providers` | Mencari Penyedia API yang andal | `keyword?`, `brand?`, `operating?`, `min_pass_rate?`, `sort?`, `limit?` | Daftar situs, status operasional, jumlah model yang didukung, tingkat kelulusan uji keaslian, referensi harga, dan tautan beranda |
-| `get_provider_detail` | Memeriksa profil satu Penyedia API | `query` (wajib), `price_limit?` | Status operasional, situs resmi terverifikasi, kuotasi harga bayar riil model representatif (grup/saluran/harga cache/tanggal observasi), uji keaslian 30 hari terakhir, reputasi, dan peringatan risiko |
-| `check_provider_verification` | Memeriksa riwayat uji keaslian Penyedia API | `query` (wajib) | Tingkat kelulusan uji keaslian 30 hari terakhir dan kumulatif, jumlah ketidaksesuaian identitas, serta tautan laporan uji keaslian publik terbaru |
-| `compare_model_prices` | Membandingkan harga bayar riil model | `model` (wajib), `limit?` | Harga referensi resmi dibandingkan harga bayar riil Penyedia API yang lolos uji keaslian dalam 30 hari terakhir (grup, saluran, harga baca/tulis cache, rasio diskon terhadap harga resmi, tanggal observasi) |
-| `check_price_fairness` | Menguji apakah saluran saat ini terlalu mahal | `provider` (wajib), `model` (wajib) | Membandingkan harga saat ini, harga terendah yang lolos uji keaslian dalam 30 hari terakhir, dan harga referensi resmi; menghasilkan kesimpulan langsung serta tautan alternatif |
-| `get_relay_market_prices` | Memeriksa tren pasar relay | `brand?`, `model?`, `limit?` | Menghasilkan median rasio harga terhadap harga resmi per saluran berdasarkan merek atau model, perubahan 7 hari terakhir, dan jumlah situs yang menjual |
-| `compare_subscription_plans` | Perbandingan harga paket bulanan & coding | `model?`, `keyword?`, `domestic_only?`, `max_price_cny?`, `monthly_yi?`, `cache_percent?`, `night_only?`, `include_team?`, `sort?`, `limit?` | Menggunakan data dan skor komprehensif yang sama dengan situs web resmi, menghitung token bulanan yang tersedia dan biaya per 100 juta token berdasarkan model serta cache hit rate (0%/50%/95%/99%) |
-| `compare_official_subscription_prices` | Perbandingan harga langganan resmi global per region | `product?`, `plan?`, `region?`, `channel?`, `limit?` | Harga langganan resmi di berbagai negara dan region yang diverifikasi dalam 7 hari terakhir (situs resmi / App Store / Google Play) beserta peringkat konversi ke RMB |
-| `compare_gift_card_prices` | Perbandingan harga Gift Card global | `brand?`, `region?`, `denomination?`, `limit?` | Nilai nominal, harga bayar riil, konversi ke RMB, dan metode pembayaran untuk pengisian langsung resmi Apple / Google Play serta saluran publik |
-| `list_daily_wool` | Klaim kuota gratis resmi harian | `cycle?`, `api_only?`, `limit?` | Siklus pembaruan, estimasi nilai, model yang tersedia, tanggal verifikasi dan batas waktu, tautan klaim resmi, dan tautan tutorial |
-| `list_free_relays` | Mencari Relay gratis | `keyword?`, `open_only?`, `limit?` | Status pendaftaran terbuka, model yang tersedia, keterangan kuota dan batasan, serta tautan halaman detail di situs |
-| `get_daily_updates` | Memantau penurunan harga terbaru & penghindaran risiko | `days?` (1–7), `kind?`, `limit?` | Pembaruan publik 1–7 hari terakhir: penurunan harga Penyedia API, temuan ketidaksesuaian identitas, dan peringatan penghentian layanan |
-| `search_account_guides` | Mencari panduan akun & penggunaan | `keyword?`, `kind?`, `limit?` | Ringkasan buku panduan merek & entri umum, poin kepatuhan anti-blokir, tanggal verifikasi, dan tautan `/guides/{slug}` |
-| `get_account_guide` | Membaca satu artikel panduan penggunaan | `slug` (wajib) | Kesimpulan utama, tingkatan paket, perbandingan rute, pemecahan masalah umum, dan tautan halaman pendamping `.md` |
-| `search_account_market` | Memeriksa harga pasar akun & top-up publik | `kind?`, `brand?`, `keyword?`, `buy_method?`, `limit?` | Harga produk yang dijual secara publik, durasi, status pemenuhan garansi, atau tautan profil penyedia layanan publik |
+| `search_providers` | Cari Penyedia API yang andal | `keyword?`, `brand?`, `operating?`, `min_pass_rate?`, `sort?`, `limit?` | Daftar situs, status operasional, jumlah model yang tercakup, tingkat kelulusan uji keaslian, referensi harga, dan tautan halaman utama |
+| `get_provider_detail` | Lihat profil satu Penyedia API | `query` (wajib), `price_limit?` | Status operasional, situs resmi terverifikasi, harga aktual model representatif (grup/saluran/harga cache/hari observasi), uji keaslian 30 hari terakhir, reputasi, dan peringatan risiko |
+| `check_provider_verification` | Lihat catatan uji keaslian Penyedia API | `query` (wajib) | Tingkat kelulusan uji keaslian 30 hari terakhir dan kumulatif, jumlah ketidakcocokan identitas, dan tautan laporan uji keaslian publik terbaru |
+| `compare_model_prices` | Bandingkan harga aktual model | `model` (wajib), `limit?` | Harga referensi resmi dibandingkan harga aktual Penyedia API yang lolos uji keaslian dalam 30 hari terakhir (grup, saluran, harga baca/tulis cache, ekuivalen diskon, hari observasi) |
+| `check_price_fairness` | Uji apakah saluran saat ini terlalu mahal | `provider` (wajib), `model` (wajib) | Membandingkan harga saat ini, harga terendah yang lolos uji keaslian dalam 30 hari terakhir, dan harga referensi resmi; mengembalikan kesimpulan intuitif serta tautan alternatif |
+| `get_relay_market_prices` | Lihat kondisi pasar Penyedia API | `brand?`, `model?`, `limit?` | Mengembalikan median tiap saluran sebagai ekuivalen diskon dari harga resmi berdasarkan merek atau model, perubahan 7 hari terakhir, dan jumlah situs yang menjual |
+| `compare_subscription_plans` | Perbandingan paket bulanan dan paket coding | `model?`, `keyword?`, `domestic_only?`, `max_price_cny?`, `monthly_yi?`, `cache_percent?`, `night_only?`, `include_team?`, `sort?`, `limit?` | Menggunakan kumpulan data dan skor komprehensif yang sama dengan situs resmi; menghitung Token yang tersedia per bulan dan biaya per 100 juta berdasarkan model dan rasio cache hit (0%/50%/95%/99%) |
+| `compare_official_subscription_prices` | Perbandingan Langganan resmi antarwilayah global | `product?`, `plan?`, `region?`, `channel?`, `limit?` | Harga Langganan resmi di berbagai negara dan wilayah yang diverifikasi dalam 7 hari terakhir (situs resmi / App Store / Google Play) dan peringkat ekuivalen dalam RMB |
+| `compare_gift_card_prices` | Perbandingan Gift Card global | `brand?`, `region?`, `denomination?`, `limit?` | Nilai nominal isi ulang langsung resmi Apple / Google Play dan saluran publik, harga aktual, ekuivalen RMB, dan metode pembayaran |
+| `list_daily_wool` | Ambil Kuota AI Gratis Harian resmi | `cycle?`, `api_only?`, `limit?` | Siklus penyegaran, estimasi nilai, model yang tersedia, tanggal verifikasi dan berakhir, pintu masuk klaim resmi, dan tautan tutorial |
+| `list_free_relays` | Cari Relay gratis | `keyword?`, `open_only?`, `limit?` | Status pendaftaran terbuka, model yang tersedia, kuota dan penjelasan batasan, serta tautan halaman detail di situs |
+| `get_daily_updates` | Lihat penurunan harga dan peringatan risiko terkini | `days?` (1–7), `kind?`, `limit?` | Dinamika publik 1–7 hari terakhir: penurunan harga Penyedia API, temuan ketidakcocokan identitas, dan peringatan penghentian layanan |
+| `search_account_guides` | Cari akun dan Panduan AI | `keyword?`, `kind?`, `limit?` | Ringkasan manual merek dan entri umum, poin kepatuhan pencegahan pemblokiran, tanggal verifikasi, dan tautan `/guides/{slug}` |
+| `get_account_guide` | Baca satu Panduan AI | `slug` (wajib) | Kesimpulan inti, tingkatan paket, perbandingan jalur, penanganan masalah umum, dan tautan halaman pendamping `.md` |
+| `search_account_market` | Lihat akun publik dan harga isi ulang | `kind?`, `brand?`, `keyword?`, `buy_method?`, `limit?` | Harga produk yang dijual publik, durasi, status pemenuhan garansi, atau tautan profil penyedia layanan publik |
 
 </details>
 
 <details>
-<summary>Buka untuk melihat: Startup AI, Kebijakan OPC & Dukungan Komputasi Cloud (7 alat)</summary>
+<summary>Perluas untuk melihat: Startup AI, kebijakan OPC, dan dukungan komputasi cloud (7 item)</summary>
 
-| Nama Alat | Skenario Penggunaan | Parameter Utama | Poin Output |
+| Nama alat | Skenario penggunaan | Parameter kunci | Poin yang dikembalikan |
 | :--- | :--- | :--- | :--- |
-| `search_opc_policies` | Memeriksa kebijakan OPC & voucher komputasi nasional | `city?`, `policy_type?`, `keyword?`, `verified_only?`, `compare_cities?`, `limit?` | Kebijakan dukungan OPC yang berlaku di berbagai daerah serta voucher komputasi/voucher Token, perbandingan lintas kota, naskah resmi asli, dan tautan lampiran |
-| `search_opc_parks` | Memeriksa kawasan OPC nasional & reputasi | `city?`, `keyword?`, `gov_only?`, `supports_desk_registration?`, `limit?` | Meja kerja bebas sewa, dukungan pendaftaran alamat usaha, fasilitas komputasi pendukung, lokasi presisi, dan ulasan penghuni asli |
-| `search_startup_cloud_credits` | Memeriksa kuota dukungan cloud tanpa ekuitas dari perusahaan teknologi besar | `region?`, `category?`, `self_funded_only?`, `keyword?`, `limit?` | 30 paket dukungan startup AI & komputasi cloud resmi dari perusahaan teknologi besar domestik dan internasional (kuota bebas ekuitas, syarat pengajuan mandiri langsung, dan portal pendaftaran resmi) |
-| `search_startup_toolbox` | Memeriksa kotak alat Startup AI real-time | `scene?`, `open_source_only?`, `free_only?`, `keyword?`, `limit?` | Terhubung langsung ke repositori 6.900+ aplikasi AI, menyaring bintang GitHub real-time, alternatif open-source, dan opsi gratis berdasarkan 6 skenario pengembangan independen |
-| `get_compliance_guide` | Memeriksa pengurusan izin usaha startup & penghindaran kendala | `topic?`, `stage?`, `scenario?`, `category?` | 22 panduan praktis siklus penuh: biaya resmi vs harga perantara, langkah pengajuan mandiri, daftar dokumen, templat pemeriksaan mandiri yang dapat disalin, dan tips menghindari penolakan berkas |
-| `search_startup_cases` | Memeriksa studi kasus praktis Startup AI | `topic?`, `keyword?`, `limit?` | Mengumpulkan ulasan monetisasi independen garis depan, praktik rekayasa penghematan biaya, dan evaluasi mitigasi risiko, disertai tautan artikel asli `/news/{slug}` |
-| `estimate_startup_plan` | Kalkulator biaya tahun pertama Startup AI | `city?`, `business_model?`, `stage?`, `monthly_yi?`, `team_size?` | Membandingkan secara real-time total pengeluaran kas tahun pertama, burn rate bulanan, volume pesanan balik modal antara jalur reguler dan jalur hemat, serta kumpulan referensi kebijakan/kuota cloud non-garansi |
+| `search_opc_policies` | Lihat kebijakan OPC nasional dan voucher komputasi | `city?`, `policy_type?`, `keyword?`, `verified_only?`, `compare_cities?`, `limit?` | Kebijakan dukungan OPC yang berlaku di tiap daerah serta voucher komputasi/voucher Token, perbandingan lintas kota, teks resmi, dan tautan lampiran |
+| `search_opc_parks` | Lihat taman OPC nasional dan reputasinya | `city?`, `keyword?`, `gov_only?`, `supports_desk_registration?`, `limit?` | Workstation bebas sewa, dukungan registrasi workstation, fasilitas komputasi, lokasi presisi, dan ulasan penghuni nyata |
+| `search_startup_cloud_credits` | Lihat kredit cloud tanpa ekuitas dari perusahaan besar | `region?`, `category?`, `self_funded_only?`, `keyword?`, `limit?` | 30 paket dukungan Startup AI dan komputasi cloud resmi dari perusahaan besar dalam dan luar negeri (kredit tanpa ekuitas, ambang pengajuan langsung mandiri, dan pintu masuk aplikasi resmi) |
+| `search_startup_toolbox` | Lihat kotak alat Startup AI real-time | `scene?`, `open_source_only?`, `free_only?`, `keyword?`, `limit?` | Terhubung langsung ke pustaka 6.900+ Aplikasi AI, menyaring bintang real-time, alternatif open source, dan solusi gratis berdasarkan 6 skenario pengembangan independen utama |
+| `get_compliance_guide` | Lihat pengurusan kualifikasi startup dan penghindaran jebakan | `topic?`, `stage?`, `scenario?`, `category?` | 22 panduan praktik siklus penuh: biaya resmi vs harga perantara, langkah mandiri, daftar dokumen, templat pemeriksaan mandiri yang bisa disalin, dan penghindaran jebakan penolakan berkas |
+| `search_startup_cases` | Lihat studi kasus nyata Startup AI | `topic?`, `keyword?`, `limit?` | Mengumpulkan monetisasi independen garis depan, praktik rekayasa pengurangan biaya, dan retrospektif penghindaran risiko, disertai tautan teks asli `/news/{slug}` |
+| `estimate_startup_plan` | Kalkulator biaya tahun pertama Startup AI | `city?`, `business_model?`, `stage?`, `monthly_yi?`, `team_size?` | Membandingkan secara real-time total pengeluaran tunai tahun pertama jalur konvensional vs jalur hemat, garis burn rate bulanan, jumlah pesanan untuk balik modal, dan kumpulan referensi kebijakan non-garansi/kredit cloud |
 
 </details>
 
 ---
-## Setelah Terpasang, Anda Bisa Langsung Bertanya Seperti Ini
+## Setelah terpasang, Anda bisa langsung bertanya seperti ini
 
-Pertanyaan berikut dapat langsung disalin dan dikirim ke Asisten AI yang sudah terhubung dengan Skill / MCP Mozhenzhen:
+Pertanyaan berikut dapat langsung disalin ke Asisten AI yang sudah terhubung dengan Skill / MCP Mozhenzhen:
 
 1. **Uji keaslian dan perbandingan harga Penyedia API**
-   > Tolong cek berapa harga referensi resmi `Claude Opus 4.6`? Di antara Penyedia API yang lolos uji keaslian di Mozhenzhen dalam 30 hari terakhir, mana saja yang harga bayar aktualnya lebih rendah? Sertakan tautan halaman aslinya.
-2. **Cek apakah kanal saat ini kemahalan**
-   > Saya menggunakan `Claude Sonnet 4.6` di sebuah Penyedia API, tolong periksa riwayat uji keaslian penyedia ini dalam 30 hari terakhir, sekaligus cek apakah harga yang saya bayar sekarang kemahalan.
-3. **Memilih paket coding bulanan**
-   > Anggaran bulanan saya di bawah 100 CNY, perlu mendukung pembelian langsung dari Tiongkok Daratan, dengan pemakaian bulanan sekitar 500 juta Token (dihitung dengan rasio cache hit 95%). Tolong pilihkan beberapa paket coding AI yang ekonomis.
-4. **Mencari kuota API gratis hari ini dan Relay gratis**
-   > Kuota AI gratis resmi mana saja yang mendukung pemanggilan API dan bisa diklaim hari ini? Sekalian tolong carikan beberapa Relay gratis yang masih membuka pendaftaran.
-5. **Menghitung biaya Startup AI dan kredit komputasi gratis penyedia cloud besar**
-   > Saya membangun AI SaaS seorang diri di Hangzhou. Tolong gunakan Mozhenzhen untuk menghitung estimasi biaya tahun pertama, membandingkan kebijakan voucher komputasi OPC di Beijing/Hangzhou/Wuhan, serta mendaftar kredit cloud gratis tanpa ekuitas dari penyedia cloud besar yang bisa langsung diajukan oleh tim mandiri perorangan.
+   > Tolong cek berapa harga referensi resmi `Claude Opus 4.6`? Dalam 30 hari terakhir, di antara Penyedia API yang sudah teruji keasliannya di Mozhenzhen, mana saja yang harga aktualnya lebih rendah, sertakan tautan halaman aslinya.
+2. **Periksa apakah harga di channel saat ini terlalu mahal**
+   > Saya menggunakan `Claude Sonnet 4.6` di sebuah Penyedia API, tolong cocokkan catatan uji keaslian 30 hari terakhir penyedia ini, sekaligus nilai apakah harga saya sekarang kemahalan.
+3. **Pilih paket bulanan coding**
+   > Anggaran bulanan saya di bawah 100 yuan, perlu dukungan pembelian langsung domestik, penggunaan sekitar 500 juta Token per bulan (dihitung dengan 95% cache hit rate), tolong pilihkan beberapa paket coding AI yang hemat.
+4. **Cari kuota API gratis hari ini dan Relay gratis**
+   > Hari ini kuota AI gratis resmi apa saja yang mendukung panggilan API dan bisa diklaim? Sekaligus carikan beberapa Relay gratis yang masih membuka pendaftaran.
+5. **Hitung biaya Startup AI dan komputasi gratis dari perusahaan besar**
+   > Saya seorang diri membangun SaaS AI di Hangzhou, tolong hitung dengan Mozhenzhen biaya tahun pertama, bandingkan kebijakan voucher komputasi OPC Beijing/Hangzhou/Wuhan, lalu daftarkan kuota cloud tanpa ekuitas dari perusahaan besar yang bisa langsung diajukan oleh tim yang dibiayai sendiri.
 
 ---
 
-## Batasan Privasi, Standar Uji Keaslian, dan Penjelasan Sinkronisasi
+## Batas privasi, standar uji keaslian, dan catatan sinkronisasi
 
-- **Batasan Tanpa Kredensial**: Repositori ini dan MCP publik tidak pernah meminta API Key, Token, atau kata sandi akun Anda. Jika Anda perlu menguji langsung endpoint Penyedia API yang Anda miliki, silakan buka langsung versi web [Uji keaslian model Mozhenzhen](https://mozhenzhen.com/id/verify) atau gunakan alat baris perintah open-source mandiri [`mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli).
-- **Standar Uji Keaslian Objektif**: Uji keaslian Mozhenzhen didasarkan pada **pengambilan sampel independen multi-putaran** yang dibandingkan dengan **sampel referensi resmi**. Hasil yang dikembalikan membedakan secara tegas antara "Belum ada sampel uji", "Tidak dapat disimpulkan", dan "Ketidaksesuaian identitas"; saat terdeteksi "Ketidaksesuaian identitas", hanya kesimpulan publik yang ditampilkan apa adanya, tanpa spekulasi tidak berdasar mengenai model dasar, serta tidak menampilkan skor latensi atau stabilitas Penyedia API secara publik. Informasi perbandingan harga yang mencakup Hong Kong, Makau, dan Taiwan semuanya dicantumkan berdasarkan klasifikasi wilayah Tiongkok.
-- **Mekanisme Sinkronisasi Otomatis**: [`skills/mozhenzhen/SKILL.md`](../../skills/mozhenzhen/SKILL.md) disinkronkan secara otomatis setiap hari melalui `.github/workflows/sync-skill.yml` dari sumber situs resmi `https://mozhenzhen.com/SKILL.md` (tidak ada commit jika tidak ada perubahan). Repositori ini hanya menyimpan satu berkas skill pada jalur standar untuk memastikan instalasi `npx skills add mozhenzhen/mozhenzhen-skill` bersih dan bebas konflik.
+- **Batas tanpa kredensial**: Repositori ini dan MCP publik sama sekali tidak meminta API Key, Token, atau kata sandi akun Anda. Jika Anda perlu menguji langsung antarmuka suatu Penyedia API, silakan kunjungi halaman web [Uji keaslian model Mozhenzhen](https://mozhenzhen.com/id/verify) atau gunakan alat baris perintah open source independen [`mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli).
+- **Standar uji keaslian yang objektif**: Uji keaslian Mozhenzhen didasarkan pada **pengambilan sampel independen multi-putaran** yang dibandingkan dengan **sampel acuan resmi**. Hasil yang dikembalikan secara ketat membedakan antara "belum ada sampel uji keaslian", "tidak dapat ditentukan", dan "identitas tidak cocok"; ketika terdeteksi "identitas tidak cocok", hanya kesimpulan publik yang disajikan apa adanya, tanpa dugaan tanpa dasar mengenai model di baliknya, dan juga tidak menampilkan secara publik penilaian latensi atau stabilitas Penyedia API. Informasi perbandingan harga yang melibatkan Hong Kong, Makau, dan Taiwan semuanya ditandai sesuai ketentuan region Tiongkok.
+- **Mekanisme sinkronisasi otomatis**: [`skills/mozhenzhen/SKILL.md`](../../skills/mozhenzhen/SKILL.md) setiap hari secara otomatis menyinkronkan dari sumber resmi `https://mozhenzhen.com/SKILL.md` melalui `.github/workflows/sync-skill.yml` (tidak ada commit jika tidak ada perubahan), repositori hanya menyimpan satu berkas skill di jalur standar, memastikan instalasi `npx skills add mozhenzhen/mozhenzhen-skill` bersih tanpa konflik.
 
 ---
 
-## Ekosistem Open-Source Mozhenzhen
+## Ekosistem open source Mozhenzhen
 
-| Repositori / Pintu Masuk | Posisi | Skenario Penggunaan |
+| Repositori / Pintu masuk | Posisi | Skenario penggunaan |
 | :--- | :--- | :--- |
-| **[`mozhenzhen/mozhenzhen`](https://github.com/mozhenzhen)** | Halaman utama merek | Memahami kemampuan lengkap situs Mozhenzhen, skala data waktu nyata, dan pintu masuk kemitraan open-source dengan cepat |
-| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | Repositori data perbandingan harga publik yang disinkronkan setiap hari | Melihat atau mengutip versi Markdown dari perbandingan paket coding, kuota gratis, Relay gratis, dukungan penyedia cloud besar, dan harga langganan resmi global |
-| **[`mozhenzhen/mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli)** | Alat uji keaslian baris perintah tanpa dependensi | Memulai uji keaslian model, pemeriksaan input tersembunyi dan penagihan cache, serta perbandingan dua situs dalam satu layar langsung dari terminal dengan satu baris perintah |
-| **[`mozhenzhen.com/ai-assistant`](https://mozhenzhen.com/id/ai-assistant)** | Integrasi grafis dan uji coba daring | Mencoba kueri MCP waktu nyata secara daring tanpa instalasi, serta melihat langkah bergambar untuk berbagai klien |
+| **[`mozhenzhen/mozhenzhen`](https://github.com/mozhenzhen)** | Halaman utama brand | Memahami dengan cepat kemampuan seluruh situs Mozhenzhen, skala data real-time, dan pintu masuk kerja sama mitra open source |
+| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | Repositori data perbandingan harga publik yang disinkronkan harian | Melihat atau mengutip versi Markdown perbandingan harga paket coding, kuota gratis, Relay gratis, dukungan cloud perusahaan besar, dan harga Langganan resmi global |
+| **[`mozhenzhen/mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli)** | Alat uji keaslian baris perintah tanpa dependensi | Meluncurkan uji keaslian model dengan satu perintah di terminal, pemeriksaan input tersembunyi dan penagihan cache, serta perbandingan dua situs dalam satu layar |
+| **[`mozhenzhen.com/ai-assistant`](https://mozhenzhen.com/id/ai-assistant)** | Integrasi grafis dan uji coba online | Merasakan kueri MCP real-time secara online tanpa instalasi, melihat langkah bergambar untuk berbagai klien |
 
 ---
 
-## Berkontribusi dan Lisensi Open-Source
+## Kontribusi dan lisensi open source
 
-- Menemukan kesalahan atau kekurangan dokumentasi, perubahan integrasi klien, atau ingin menambahkan terjemahan: silakan baca [Panduan Kontribusi](../../CONTRIBUTING.md) atau ajukan [Issue Masukan](../../.github/ISSUE_TEMPLATE/feedback.md).
-- Koreksi data publik situs web atau petunjuk tambahan: silakan langsung kunjungi [Masukan Masalah Mozhenzhen](https://mozhenzhen.com/id/feedback).
-- Kode dan dokumentasi repositori ini bersifat open-source di bawah [MIT License](../../LICENSE).
+- Menemukan kesalahan atau kekurangan dokumentasi, perubahan integrasi klien, atau ingin menambahkan terjemahan: silakan baca [Panduan kontribusi](../../CONTRIBUTING.md) atau ajukan [Issue umpan balik](../../.github/ISSUE_TEMPLATE/feedback.md).
+- Koreksi data publik situs web atau penambahan petunjuk: silakan langsung menuju [Umpan balik masalah Mozhenzhen](https://mozhenzhen.com/id/feedback).
+- Kode dan dokumentasi repositori ini bersumber terbuka berdasarkan [MIT License](../../LICENSE).

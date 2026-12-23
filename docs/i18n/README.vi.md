@@ -2,11 +2,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../../assets/hero-intl-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="../../assets/hero-intl-light.png" />
-    <img alt="Mozhenzhen — Agent Skill chính thức và 22 công cụ MCP chỉ đọc không cần khóa" src="../../assets/hero-intl-light.png" width="100%" />
+    <img alt="Mozhenzhen — Agent Skill chính thức và 22 MCP chỉ đọc miễn khóa" src="../../assets/hero-intl-light.png" width="100%" />
   </picture>
 </div>
 
-<h3 align="center">Trước khi mua AI, tra cứu Mozhenzhen trước — Agent Skill chính thức và 22 công cụ MCP công khai chỉ đọc không cần khóa</h3>
+<h3 align="center">Trước khi mua AI, tra cứu Mozhenzhen trước — Agent Skill chính thức và 22 MCP chỉ đọc công khai không cần khóa</h3>
 
 <!-- mzz:lang-switcher:start -->
 <p align="center">
@@ -36,33 +36,33 @@
 
 <p align="center">
   <a href="https://mozhenzhen.com/vi">Trang chủ mozhenzhen.com</a> ·
-  <a href="https://github.com/mozhenzhen">Trang chủ GitHub</a> ·
+  <a href="https://github.com/mozhenzhen">Trang GitHub</a> ·
   <a href="https://github.com/mozhenzhen/ai-pricing-and-free-quota">Kho dữ liệu so sánh giá công khai</a> ·
   <a href="https://github.com/mozhenzhen/mozhenzhen-skill"><strong>Agent Skill và MCP</strong></a> ·
-  <a href="https://github.com/mozhenzhen/mozhenzhen-cli">CLI kiểm định dòng lệnh</a>
+  <a href="https://github.com/mozhenzhen/mozhenzhen-cli">CLI kiểm định mô hình</a>
 </p>
 
 ---
 
-Kho lưu trữ tích hợp Agent Skill (`SKILL.md`) và MCP công khai chỉ đọc được duy trì chính thức bởi **[Mozhenzhen](https://mozhenzhen.com/vi)**. Sau khi cài đặt, trợ lý lập trình hoặc AI trò chuyện của bạn có thể truy vấn trực tiếp dữ liệu công khai của Mozhenzhen — không cần đăng ký, không cần đăng nhập, tuyệt đối không yêu cầu API Key, và mỗi kết luận đều đi kèm liên kết trang gốc `mozhenzhen.com` có thể đối chiếu.
+**[Mozhenzhen](https://mozhenzhen.com/vi)** là kho tích hợp Agent Skill (`SKILL.md`) và MCP chỉ đọc công khai do Mozhenzhen chính thức duy trì. Sau khi cài đặt, trợ lý lập trình hoặc AI trò chuyện của bạn có thể truy vấn trực tiếp dữ liệu công khai của Mozhenzhen, không cần đăng ký, không cần đăng nhập, tuyệt đối không yêu cầu API Key, mỗi kết luận đều kèm liên kết `mozhenzhen.com` đến trang gốc để đối chiếu.
 
-> **Lập trường trung lập**: Miễn phí cho người dùng · Không tự bán dịch vụ AI · Không thu tiền xếp hạng · Nguồn có thể đối chiếu
+> **Lập trường trung lập**: Miễn phí cho người dùng · Bản thân không bán dịch vụ AI · Xếp hạng không thu phí · Nguồn có thể đối chiếu
 
 ---
 
-## Hiểu trong 3 giây: AI có thể tra cứu trực tiếp giúp bạn những gì sau khi cài đặt
+## Hiểu trong 3 giây: sau khi cài đặt, AI có thể giúp bạn tra cứu trực tiếp những gì
 
-| Kiểm định mô hình & so sánh giá nhà cung cấp API | Gói cước & đăng ký chính thức toàn cầu | Hạn mức miễn phí hàng ngày & Relay miễn phí | Khởi nghiệp AI & hỗ trợ tài nguyên tính toán |
+| Kiểm định mô hình và so sánh giá nhà cung cấp API | Gói cước và đăng ký chính thức toàn cầu | Ưu đãi miễn phí hàng ngày và Relay miễn phí | Khởi nghiệp AI và hỗ trợ tài nguyên tính toán |
 | :--- | :--- | :--- | :--- |
-| Bao phủ **10,900+** nhà cung cấp API và **1,300+** hồ sơ mô hình công khai. Kiểm tra lịch sử kiểm định trong 30 ngày gần nhất, giá chính thức so với giá thực trả và giá bộ nhớ đệm của nhà cung cấp API để đánh giá kênh hiện tại có bị mua đắt hay không. | So sánh **141** gói tháng và gói lập trình đang bán (tính toán theo ngân sách, mức sử dụng hàng tháng và tỷ lệ trúng bộ nhớ đệm 0%/50%/95%/99%), đối chiếu giá đăng ký chính thức và thẻ quà tặng tại các khu vực trên toàn cầu. | Cập nhật theo thời gian thực **124** hạng mục hạn mức AI miễn phí chính thức và **102** relay miễn phí, kèm theo chu kỳ làm mới, mô hình khả dụng, ngày xác minh, ngày hết hạn và cổng nhận chính thức. | Bao gồm **30** chương trình tài trợ đám mây không lấy cổ phần từ các tập đoàn lớn, bộ công cụ **6,900+** phần mềm AI, **22** hướng dẫn thủ tục chứng nhận khởi nghiệp, các khu chính sách OPC trên toàn quốc và công cụ tính chi phí năm đầu tiên. |
+| Bao phủ **10.900+** nhà cung cấp API và **1.300+** hồ sơ mô hình công khai. Kiểm tra hồ sơ kiểm định mô hình 30 ngày gần nhất, giá chính thức so với giá thực trả của nhà cung cấp API và giá cache, giúp đánh giá liệu kênh hiện tại có mua đắt hay không. | So sánh **141** gói cước theo tháng và gói lập trình đang bán (tính theo ngân sách, mức dùng hàng tháng và tỷ lệ trúng cache 0%/50%/95%/99%), so sánh chéo giá đăng ký chính thức và thẻ quà tặng tại các khu vực trên toàn cầu. | Truy xuất theo thời gian thực **124** ưu đãi AI miễn phí chính thức và **102** Relay miễn phí, kèm chu kỳ làm mới, mô hình khả dụng, ngày xác minh và ngày hết hạn cùng cổng nhận chính thức. | Bao gồm **30** ưu đãi cloud khởi nghiệp không lấy cổ phần từ các ông lớn công nghệ, **6.900+** phần mềm AI trong hộp công cụ, **22** bài hướng dẫn xử lý tư cách khởi nghiệp, chính sách khu công nghiệp OPC toàn quốc và công cụ tính chi phí năm đầu. |
 
 ---
 
-## Bắt đầu nhanh
+## Bắt đầu trong một bước
 
-### Cách 1: Cài đặt Agent Skill chính thức (khuyên dùng cho trợ lý lập trình)
+### Cách 1: Cài đặt Agent Skill chính thức (khuyến nghị cho trợ lý lập trình)
 
-Áp dụng cho các client hỗ trợ chuẩn Agent Skills như Claude Code, Cursor, Codex, OpenClaw, Windsurf, Antigravity:
+Áp dụng cho Claude Code, Cursor, Codex, OpenClaw, Windsurf, Antigravity và các ứng dụng hỗ trợ chuẩn Agent Skills:
 
 ```bash
 npx skills add mozhenzhen/mozhenzhen-skill
@@ -70,28 +70,28 @@ npx skills add mozhenzhen/mozhenzhen-skill
 
 ### Cách 2: Kết nối trực tiếp MCP chỉ đọc không cần khóa (Streamable HTTP)
 
-Khi kết hợp với MCP, trợ lý AI của bạn có thể tự động thực hiện truy vấn công khai theo thời gian thực ngay trong hội thoại mà không cần bất kỳ khóa xác thực nào:
+Khi kết hợp với MCP, trợ lý AI của bạn có thể tự động thực hiện truy vấn công khai theo thời gian thực ngay trong cuộc hội thoại, không cần bất kỳ khóa xác thực nào:
 
-- **Điểm cuối công khai chỉ đọc**: `https://mozhenzhen.com/api/mzz/mcp`
-- **Hướng dẫn trực quan & chạy thử trực tuyến không cần cài đặt**: <https://mozhenzhen.com/vi/ai-assistant>
+- **Điểm cuối chỉ đọc công khai**: `https://mozhenzhen.com/api/mzz/mcp`
+- **Hướng dẫn trực quan và chạy thử trực tuyến không cần cài đặt**: <https://mozhenzhen.com/vi/ai-assistant>
 
 ---
 
-## Cấu hình tích hợp cho các client phổ biến (sao chép và dùng ngay)
+## Cấu hình kết nối các ứng dụng phổ biến (sao chép là dùng được)
 
 ### Claude Code
 
 ```bash
-# 1. 安装 Agent Skill（或手动写入 ~/.claude/skills/mozhenzhen/SKILL.md）
+# 1. Cài đặt Agent Skill (hoặc ghi thủ công vào ~/.claude/skills/mozhenzhen/SKILL.md)
 npx skills add mozhenzhen/mozhenzhen-skill
 
-# 2. 添加免密钥只读 MCP 服务器
+# 2. Thêm máy chủ MCP chỉ đọc không cần khóa
 claude mcp add --transport http mozhenzhen https://mozhenzhen.com/api/mzz/mcp
 ```
 
 ### Cursor
 
-Trước tiên chạy `npx skills add mozhenzhen/mozhenzhen-skill`, sau đó thêm vào **Settings > Tools & MCP** của Cursor (hoặc tệp `.cursor/mcp.json` của dự án):
+Chạy `npx skills add mozhenzhen/mozhenzhen-skill` trước, sau đó thêm vào **Settings > Tools & MCP** của Cursor (hoặc tệp `.cursor/mcp.json` của dự án):
 
 ```json
 {
@@ -106,10 +106,10 @@ Trước tiên chạy `npx skills add mozhenzhen/mozhenzhen-skill`, sau đó th�
 ### Codex
 
 ```bash
-# 1. 安装 Agent Skill（也可 curl 下载至 ~/.codex/skills/mozhenzhen/SKILL.md）
+# 1. Cài đặt Agent Skill (cũng có thể dùng curl tải xuống ~/.codex/skills/mozhenzhen/SKILL.md)
 npx skills add mozhenzhen/mozhenzhen-skill
 
-# 2. 添加免密钥只读 MCP 服务器
+# 2. Thêm máy chủ MCP chỉ đọc không cần khóa
 codex mcp add mozhenzhen --url https://mozhenzhen.com/api/mzz/mcp
 ```
 
@@ -123,21 +123,21 @@ url = "https://mozhenzhen.com/api/mzz/mcp"
 ### OpenClaw
 
 ```bash
-# 方式 A：通过标准 Skills CLI 安装
+# Cách A: Cài đặt qua Skills CLI tiêu chuẩn
 npx skills add mozhenzhen/mozhenzhen-skill
 
-# 方式 B：直接从官网源写入本地技能目录
+# Cách B: Ghi trực tiếp từ nguồn chính thức vào thư mục kỹ năng cục bộ
 mkdir -p ~/.openclaw/skills/mozhenzhen && curl -fsSL https://mozhenzhen.com/SKILL.md -o ~/.openclaw/skills/mozhenzhen/SKILL.md
 ```
 
-Nếu bạn đã bật plugin MCP client trong OpenClaw, chỉ cần trỏ điểm cuối Streamable HTTP từ xa tới `https://mozhenzhen.com/api/mzz/mcp` (không cần điền header xác thực).
+Nếu đã bật plugin MCP client trong OpenClaw, chỉ cần trỏ điểm cuối Streamable HTTP từ xa đến `https://mozhenzhen.com/api/mzz/mcp` (không cần điền header xác thực).
 
 <details>
-<summary>Các client khác (Cherry Studio / Streamable HTTP tiêu chuẩn / AI trò chuyện hàng ngày / Dự phòng không dùng MCP)</summary>
+<summary>Các ứng dụng khác (Cherry Studio / Streamable HTTP phổ quát / AI trò chuyện hàng ngày / dự phòng không có MCP)</summary>
 
-#### 1. Cherry Studio và các MCP client Streamable HTTP tiêu chuẩn
+#### 1. Cherry Studio và ứng dụng Streamable HTTP MCP phổ quát
 
-Trong phần cài đặt MCP của client, chọn loại **Streamable HTTP**, điền địa chỉ `https://mozhenzhen.com/api/mzz/mcp` và không cần điền khóa. Các client hỗ trợ nhập JSON có thể dùng trực tiếp:
+Trong phần cài đặt MCP của ứng dụng, chọn loại **Streamable HTTP**, điền địa chỉ `https://mozhenzhen.com/api/mzz/mcp`, không cần điền khóa. Các ứng dụng hỗ trợ nhập JSON có thể dùng trực tiếp:
 
 ```json
 {
@@ -151,26 +151,26 @@ Trong phần cài đặt MCP của client, chọn loại **Streamable HTTP**, đ
 
 #### 2. AI trò chuyện hàng ngày (ChatGPT / Kimi / Doubao / Claude, v.v.)
 
-Tải xuống [`https://mozhenzhen.com/SKILL.md`](https://mozhenzhen.com/SKILL.md) (hoặc [`skills/mozhenzhen/SKILL.md`](../../skills/mozhenzhen/SKILL.md) trong kho lưu trữ này) và tải lên cửa sổ hội thoại, hoặc gửi trực tiếp đoạn hướng dẫn sau cho AI có hỗ trợ truy cập internet:
+Tải xuống [`https://mozhenzhen.com/SKILL.md`](https://mozhenzhen.com/SKILL.md) (hoặc tệp [`skills/mozhenzhen/SKILL.md`](../../skills/mozhenzhen/SKILL.md) trong kho này) và tải lên cửa sổ hội thoại, hoặc gửi trực tiếp đoạn hướng dẫn dưới đây cho AI hỗ trợ kết nối mạng:
 
-> Vui lòng đọc hướng dẫn sử dụng trong `https://mozhenzhen.com/SKILL.md` trước. Từ nay về sau, khi tôi hỏi về độ tin cậy của nhà cung cấp API, báo giá mô hình, gói cước tháng, so sánh giá đăng ký chính thức, hạn mức AI miễn phí hoặc các chương trình hỗ trợ đám mây khởi nghiệp từ các tập đoàn lớn, hãy làm theo hướng dẫn này để tra cứu dữ liệu công khai trên Mozhenzhen giúp tôi và đính kèm liên kết trang gốc chính thức sau mỗi kết luận.
+> Vui lòng đọc hướng dẫn sử dụng trong `https://mozhenzhen.com/SKILL.md` trước. Sau này khi tôi hỏi về nhà cung cấp API thật hay giả, báo giá mô hình, gói cước theo tháng, so sánh giá đăng ký chính thức, ưu đãi AI miễn phí hoặc hỗ trợ cloud khởi nghiệp từ các ông lớn công nghệ, hãy tra cứu dữ liệu công khai của Mozhenzhen theo hướng dẫn này, và đính kèm liên kết trang gốc chính thức sau mỗi kết luận.
 
-#### 3. Tải Skill thủ công và phương án dự phòng HTTP / Markdown không dùng MCP
+#### 3. Tải Skill thủ công và dự phòng HTTP / Markdown khi không có MCP
 
 ```bash
-# 手动下载到 Claude Code（Codex 将 .claude 替换为 .codex）
+# Tải thủ công về Claude Code (với Codex, thay .claude bằng .codex)
 mkdir -p ~/.claude/skills/mozhenzhen && curl -fsSL https://mozhenzhen.com/SKILL.md -o ~/.claude/skills/mozhenzhen/SKILL.md
 
-# 未装 MCP 时可直接通过 JSON-RPC HTTP 试跑（单次 batch 上限 3 条）
+# Khi chưa cài MCP, có thể chạy thử trực tiếp qua JSON-RPC HTTP (tối đa 3 mục mỗi batch)
 curl -fsSL -X POST https://mozhenzhen.com/api/mzz/mcp \
   -H "Content-Type: application/json" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"compare_model_prices","arguments":{"model":"claude-opus-4-6","limit":5}}}'
 ```
 
-Nếu client chỉ hỗ trợ đọc trang web, bạn cũng có thể truy cập trực tiếp các trang Markdown văn bản thuần đi kèm và chỉ mục toàn trang:
+Nếu ứng dụng chỉ hỗ trợ đọc trang web, bạn cũng có thể truy cập trực tiếp trang Markdown văn bản thuần đồng hành và chỉ mục toàn trang:
 
-- Tài liệu đi kèm trang thực thể: `/models/{slug}.md`, `/providers/{slug}.md`, `/relay-market/{brand}.md`, `/software/{slug}.md`, `/plans/{slug}.md`, `/wool/{slug}.md`, `/guides/{slug}.md`, `/ai-accounts/providers/{id}.md`, `/ai-accounts/official-prices/{product}/{plan}.md`, `/ai-accounts/gift-cards/{brand}/{region}.md`
-- Chỉ mục trang web: `https://mozhenzhen.com/llms.txt` và `https://mozhenzhen.com/llms-full.txt`
+- Tài liệu đồng hành trang thực thể: `/models/{slug}.md`, `/providers/{slug}.md`, `/relay-market/{brand}.md`, `/software/{slug}.md`, `/plans/{slug}.md`, `/wool/{slug}.md`, `/guides/{slug}.md`, `/ai-accounts/providers/{id}.md`, `/ai-accounts/official-prices/{product}/{plan}.md`, `/ai-accounts/gift-cards/{brand}/{region}.md`
+- Chỉ mục trang: `https://mozhenzhen.com/llms.txt` và `https://mozhenzhen.com/llms-full.txt`
 
 </details>
 
@@ -180,100 +180,100 @@ Nếu client chỉ hỗ trợ đọc trang web, bạn cũng có thể truy cập
 
 ```mermaid
 flowchart LR
-    A["Trợ lý AI của bạn<br/>Claude Code / Cursor / Codex / OpenClaw"] --> B["Mô tả kỹ năng SKILL.md<br/>Quy trình truy vấn & ràng buộc tiêu chuẩn khách quan"]
+    A["Trợ lý AI của bạn<br/>Claude Code / Cursor / Codex / OpenClaw"] --> B["Mô tả kỹ năng SKILL.md<br/>Quy trình truy vấn và ràng buộc tiêu chuẩn khách quan"]
     A --> C["Endpoint MCP không cần khóa<br/>POST /api/mzz/mcp"]
-    B -. 引导按场景组合调用 .-> C
-    C --> D["Bản sao chỉ đọc công khai Mozhenzhen<br/>22 công cụ (15 cốt lõi + 7 khởi nghiệp)"]
-    D --> E["Kết quả có cấu trúc & liên kết trang gốc<br/>https://mozhenzhen.com/..."]
+    B -.->|"Hướng dẫn kết hợp lệnh gọi theo tình huống"| C
+    C --> D["Cơ sở dữ liệu phụ chỉ đọc công khai của Mozhenzhen<br/>22 công cụ (15 cốt lõi + 7 khởi nghiệp)"]
+    D --> E["Kết quả có cấu trúc và liên kết trang gốc<br/>https://mozhenzhen.com/..."]
 ```
 
 ---
 ## Danh sách 22 công cụ MCP chỉ đọc không cần khóa
 
-Hiện đang mở công khai **22 công cụ chỉ đọc** (phiên bản giao thức `2025-06-18` / `2025-03-26` / `2024-11-05`, `GET https://mozhenzhen.com/api/mzz/mcp` có thể kéo trực tiếp danh sách JSON theo thời gian thực):
+Hiện đang công khai **22 công cụ chỉ đọc** (phiên bản giao thức `2025-06-18` / `2025-03-26` / `2024-11-05`, `GET https://mozhenzhen.com/api/mzz/mcp` có thể truy xuất trực tiếp danh sách JSON thời gian thực):
 
 | Nhóm | Số lượng | Tóm tắt nội dung bao phủ |
 | :--- | :---: | :--- |
-| **Công cụ đánh giá & so sánh giá cốt lõi** | **15 mục** | Lọc/hồ sơ/kiểm định nhà cung cấp API, so sánh giá thực trả mô hình, tự kiểm tra đắt hay rẻ, chỉ số thị trường trung chuyển, so sánh gói tháng & gói lập trình, so sánh giá đăng ký chính thức & thẻ quà tặng toàn cầu, hạn mức miễn phí hàng ngày, relay miễn phí, cảnh báo giảm giá & né bẫy gần đây, hướng dẫn tài khoản & sử dụng |
-| **Công cụ khởi nghiệp AI & tài nguyên tính toán** | **7 mục** | Đối chiếu chính sách OPC & phiếu trợ giá tính toán liên thành phố toàn quốc, khu công nghệ OPC & chỗ ngồi miễn phí thuê, 30 gói hạn mức đám mây khởi nghiệp không đổi cổ phần từ các hãng lớn, hộp công cụ hơn 6.900 phần mềm AI, 22 bài hướng dẫn thủ tục pháp lý khởi nghiệp, tình huống thực chiến khởi nghiệp AI, máy tính chi phí năm đầu & tiết kiệm |
+| **Công cụ đánh giá cốt lõi và so sánh giá** | **15 công cụ** | Lọc/hồ sơ/kiểm định nhà cung cấp API, so sánh giá thực trả theo mô hình, tự kiểm tra đắt hay rẻ, chỉ số thị trường nhà cung cấp API, so sánh gói cước theo tháng và gói lập trình, so sánh đăng ký chính thức và thẻ quà tặng toàn cầu, hạn mức miễn phí hàng ngày, relay miễn phí, giảm giá gần đây và cảnh báo rủi ro, tài khoản và hướng dẫn sử dụng |
+| **Công cụ khởi nghiệp AI và tài nguyên điện toán** | **7 công cụ** | So sánh chéo nhiều thành phố về chính sách OPC và phiếu điện toán toàn quốc, khu công viên OPC và chỗ làm việc miễn thuê, 30 hạn mức điện toán đám mây khởi nghiệp không cổ phần từ các công ty lớn, hộp công cụ hơn 6,900 phần mềm AI, 22 hướng dẫn tư cách khởi nghiệp, ví dụ thực chiến khởi nghiệp AI, máy tính chi phí năm đầu và tiết kiệm |
 
 <details>
-<summary>Mở rộng để xem: Đánh giá cốt lõi, so sánh giá, hạn mức miễn phí & hướng dẫn sử dụng (15 mục)</summary>
+<summary>Mở rộng để xem: đánh giá cốt lõi, so sánh giá, hạn mức miễn phí và hướng dẫn sử dụng (15 công cụ)</summary>
 
-| Tên công cụ | Tình huống áp dụng | Tham số đầu vào chính | Điểm chính trả về |
+| Tên công cụ | Tình huống áp dụng | Tham số đầu vào chính | Thông tin trả về chính |
 | :--- | :--- | :--- | :--- |
-| `search_providers` | Tìm nhà cung cấp API đáng tin cậy | `keyword?`, `brand?`, `operating?`, `min_pass_rate?`, `sort?`, `limit?` | Danh sách trang, trạng thái vận hành, số mô hình hỗ trợ, tỷ lệ vượt qua kiểm định, giá tham khảo và liên kết trang chủ |
-| `get_provider_detail` | Tra cứu hồ sơ một nhà cung cấp API | `query` (bắt buộc), `price_limit?` | Trạng thái vận hành, trang web chính thức đã xác minh, báo giá thực trả mô hình tiêu biểu (nhóm/kênh/giá cache/ngày quan sát), kết quả kiểm định 30 ngày gần nhất, đánh giá uy tín & cảnh báo rủi ro |
-| `check_provider_verification` | Tra cứu lịch sử kiểm định nhà cung cấp API | `query` (bắt buộc) | Tỷ lệ vượt qua kiểm định 30 ngày gần nhất và lũy kế, số lần không khớp danh tính và liên kết báo cáo kiểm định công khai gần nhất |
-| `compare_model_prices` | So sánh giá thực trả mô hình | `model` (bắt buộc), `limit?` | Đối chiếu giá tham khảo chính thức với giá thực trả của các nhà cung cấp API đã kiểm định trong 30 ngày gần nhất (nhóm, kênh, giá đọc/ghi cache, quy đổi tỷ lệ chiết khấu, ngày quan sát) |
-| `check_price_fairness` | Kiểm tra kênh hiện tại có đắt không | `provider` (bắt buộc), `model` (bắt buộc) | So sánh giá hiện tại, mức giá thấp nhất đã kiểm định trong 30 ngày gần nhất và giá tham khảo chính thức, trả về kết luận trực quan cùng liên kết thay thế |
-| `get_relay_market_prices` | Tra cứu biến động thị trường trung chuyển | `brand?`, `model?`, `limit?` | Trả về trung vị tỷ lệ quy đổi so với giá chính thức theo thương hiệu hoặc mô hình, biến động tăng/giảm 7 ngày gần nhất và số trang đang bán |
-| `compare_subscription_plans` | So sánh giá gói tháng & gói lập trình | `model?`, `keyword?`, `domestic_only?`, `max_price_cny?`, `monthly_yi?`, `cache_percent?`, `night_only?`, `include_team?`, `sort?`, `limit?` | Dùng chung bộ dữ liệu và điểm tổng hợp với trang chủ, hạch toán lượng Token khả dụng hàng tháng và chi phí trên mỗi trăm triệu Token theo mô hình và tỷ lệ trúng cache (0%/50%/95%/99%) |
-| `compare_official_subscription_prices` | So sánh giá đăng ký chính thức toàn cầu theo khu vực | `product?`, `plan?`, `region?`, `channel?`, `limit?` | Giá đăng ký chính thức tại các quốc gia và khu vực đã được xác minh trong 7 ngày gần nhất (Trang chính thức / App Store / Google Play) và bảng xếp hạng quy đổi sang Nhân dân tệ |
-| `compare_gift_card_prices` | So sánh giá thẻ quà tặng toàn cầu | `brand?`, `region?`, `denomination?`, `limit?` | Mệnh giá nạp trực tiếp chính thức Apple / Google Play và qua kênh công khai, giá thực trả, quy đổi Nhân dân tệ và phương thức thanh toán |
-| `list_daily_wool` | Nhận hạn mức miễn phí chính thức hàng ngày | `cycle?`, `api_only?`, `limit?` | Chu kỳ làm mới, giá trị ước tính, mô hình khả dụng, ngày xác minh & ngày hết hạn, cổng nhận chính thức và liên kết hướng dẫn |
-| `list_free_relays` | Tìm relay miễn phí | `keyword?`, `open_only?`, `limit?` | Trạng thái mở đăng ký, mô hình khả dụng, mô tả hạn mức & giới hạn cùng liên kết trang chi tiết nội bộ |
-| `get_daily_updates` | Xem giảm giá & cảnh báo né bẫy gần đây | `days?` (1–7), `kind?`, `limit?` | Biến động công khai 1–7 ngày gần nhất: nhà cung cấp API giảm giá, phát hiện không khớp danh tính và cảnh báo ngừng hoạt động |
-| `search_account_guides` | Tìm hướng dẫn tài khoản & sử dụng | `keyword?`, `kind?`, `limit?` | Tóm tắt sổ tay thương hiệu và thuật ngữ chung, điểm tuân thủ chống khóa tài khoản, ngày xác minh và liên kết `/guides/{slug}` |
-| `get_account_guide` | Đọc một bài hướng dẫn sử dụng | `slug` (bắt buộc) | Kết luận cốt lõi, phân bậc gói cước, so sánh lộ trình, xử lý sự cố thường gặp và liên kết trang đồng hành `.md` |
-| `search_account_market` | Tra cứu giá tài khoản & nạp tiền công khai | `kind?`, `brand?`, `keyword?`, `buy_method?`, `limit?` | Giá sản phẩm đang bán công khai, thời hạn, tình trạng đạt chuẩn bảo hành hoặc liên kết hồ sơ nhà cung cấp công khai |
+| `search_providers` | Tìm nhà cung cấp API đáng tin cậy | `keyword?`, `brand?`, `operating?`, `min_pass_rate?`, `sort?`, `limit?` | Danh sách trang, trạng thái vận hành, số mô hình bao phủ, tỷ lệ đạt kiểm định mô hình, tham chiếu giá và liên kết trang chủ |
+| `get_provider_detail` | Xem hồ sơ một nhà cung cấp API | `query` (bắt buộc), `price_limit?` | Trạng thái vận hành, website chính thức đã xác minh, báo giá thực trả của mô hình đại diện (nhóm/kênh/giá bộ nhớ đệm/ngày quan sát), kiểm định mô hình 30 ngày gần nhất, đánh giá cộng đồng và cảnh báo rủi ro |
+| `check_provider_verification` | Xem lịch sử kiểm định mô hình của nhà cung cấp API | `query` (bắt buộc) | Tỷ lệ đạt kiểm định mô hình trong 30 ngày gần nhất và lũy kế, số lần sai lệch danh tính và liên kết báo cáo kiểm định công khai gần nhất |
+| `compare_model_prices` | So sánh giá thực trả theo mô hình | `model` (bắt buộc), `limit?` | Giá tham chiếu chính thức so với giá thực trả của nhà cung cấp API đã qua kiểm định mô hình trong 30 ngày gần nhất (nhóm, kênh, giá đọc/ghi bộ nhớ đệm, mức chiết khấu quy đổi, ngày quan sát) |
+| `check_price_fairness` | Kiểm tra kênh hiện tại có đắt không | `provider` (bắt buộc), `model` (bắt buộc) | So sánh giá hiện tại, giá thấp nhất đã qua kiểm định mô hình trong 30 ngày gần nhất và giá tham chiếu chính thức, trả về kết luận trực quan và liên kết thay thế |
+| `get_relay_market_prices` | Xem thị trường nhà cung cấp API | `brand?`, `model?`, `limit?` | Theo thương hiệu hoặc mô hình, trả về trung vị mức chiết khấu quy đổi so với giá chính thức của từng kênh, biến động tăng/giảm 7 ngày gần nhất và số trang đang bán |
+| `compare_subscription_plans` | So sánh gói cước theo tháng và gói lập trình | `model?`, `keyword?`, `domestic_only?`, `max_price_cny?`, `monthly_yi?`, `cache_percent?`, `night_only?`, `include_team?`, `sort?`, `limit?` | Tái sử dụng cùng bộ dữ liệu và điểm tổng hợp của website chính thức, tính toán Token khả dụng hàng tháng và chi phí trên mỗi trăm triệu theo mô hình và tỷ lệ trúng bộ nhớ đệm (0%/50%/95%/99%) |
+| `compare_official_subscription_prices` | So sánh giá đăng ký chính thức toàn cầu theo khu vực | `product?`, `plan?`, `region?`, `channel?`, `limit?` | Giá đăng ký chính thức tại các quốc gia và khu vực đã được xác minh trong 7 ngày gần nhất (website chính thức / App Store / Google Play) và bảng xếp hạng quy đổi sang nhân dân tệ |
+| `compare_gift_card_prices` | So sánh giá thẻ quà tặng toàn cầu | `brand?`, `region?`, `denomination?`, `limit?` | Mệnh giá nạp trực tiếp chính thức và kênh công khai của Apple / Google Play, giá thực trả, quy đổi sang nhân dân tệ và phương thức thanh toán |
+| `list_daily_wool` | Nhận hạn mức miễn phí chính thức hàng ngày | `cycle?`, `api_only?`, `limit?` | Chu kỳ làm mới, giá trị ước tính, mô hình khả dụng, ngày xác minh và ngày hết hạn, cổng nhận chính thức và liên kết hướng dẫn |
+| `list_free_relays` | Tìm relay miễn phí | `keyword?`, `open_only?`, `limit?` | Trạng thái mở đăng ký, mô hình khả dụng, hạn mức và mô tả giới hạn, liên kết trang chi tiết trong site |
+| `get_daily_updates` | Xem giảm giá gần đây và cảnh báo rủi ro | `days?` (1–7), `kind?`, `limit?` | Diễn biến công khai trong 1–7 ngày gần nhất: nhà cung cấp API giảm giá, phát hiện sai lệch danh tính và cảnh báo ngừng vận hành |
+| `search_account_guides` | Tìm kiếm tài khoản và hướng dẫn sử dụng | `keyword?`, `kind?`, `limit?` | Tóm tắt cẩm nang thương hiệu và mục từ chung, điểm chính về chống khóa và tuân thủ, ngày xác minh và liên kết `/guides/{slug}` |
+| `get_account_guide` | Đọc một hướng dẫn sử dụng | `slug` (bắt buộc) | Kết luận cốt lõi, các bậc gói cước, so sánh lộ trình, xử lý sự cố thường gặp và liên kết trang đồng hành `.md` |
+| `search_account_market` | Xem thị trường tài khoản công khai và nạp tiền | `kind?`, `brand?`, `keyword?`, `buy_method?`, `limit?` | Giá sản phẩm đang bán công khai, thời hạn, tình trạng đạt bảo hành hoặc liên kết hồ sơ nhà cung cấp dịch vụ công khai |
 
 </details>
 
 <details>
-<summary>Mở rộng để xem: Khởi nghiệp AI, chính sách OPC & hỗ trợ hạ tầng tính toán đám mây (7 mục)</summary>
+<summary>Mở rộng để xem: khởi nghiệp AI, chính sách OPC và hỗ trợ điện toán đám mây (7 công cụ)</summary>
 
-| Tên công cụ | Tình huống áp dụng | Tham số đầu vào chính | Điểm chính trả về |
+| Tên công cụ | Tình huống áp dụng | Tham số đầu vào chính | Thông tin trả về chính |
 | :--- | :--- | :--- | :--- |
-| `search_opc_policies` | Tra cứu chính sách OPC & phiếu tính toán toàn quốc | `city?`, `policy_type?`, `keyword?`, `verified_only?`, `compare_cities?`, `limit?` | Chính sách hỗ trợ OPC và phiếu tính toán/phiếu Token còn hiệu lực tại các địa phương, đối chiếu ngang giữa nhiều thành phố, văn bản gốc chính thức và liên kết tệp đính kèm |
-| `search_opc_parks` | Tra cứu khu công nghệ OPC & đánh giá toàn quốc | `city?`, `keyword?`, `gov_only?`, `supports_desk_registration?`, `limit?` | Chỗ ngồi miễn phí thuê, hỗ trợ đăng ký địa chỉ kinh doanh, hạ tầng tính toán đi kèm, vị trí chính xác và đánh giá thực tế từ người đã vào làm việc |
-| `search_startup_cloud_credits` | Tra cứu hạn mức hỗ trợ đám mây không đổi cổ phần từ các hãng lớn | `region?`, `category?`, `self_funded_only?`, `keyword?`, `limit?` | 30 gói hỗ trợ khởi nghiệp AI & tính toán đám mây chính thức từ các hãng lớn trong và ngoài nước (hạn mức không đổi cổ phần, điều kiện tự đăng ký trực tiếp và cổng đăng ký chính thức) |
-| `search_startup_toolbox` | Tra cứu hộp công cụ khởi nghiệp AI theo thời gian thực | `scene?`, `open_source_only?`, `free_only?`, `keyword?`, `limit?` | Kết nối trực tiếp kho hơn 6.900 phần mềm AI, lọc số sao theo thời gian thực, giải pháp mã nguồn mở thay thế và phương án miễn phí theo 6 bối cảnh phát triển độc lập |
-| `get_compliance_guide` | Tra cứu thủ tục pháp lý khởi nghiệp & né bẫy | `topic?`, `stage?`, `scenario?`, `category?` | 22 bài hướng dẫn thực hành toàn chu kỳ: phí nhà nước so với giá dịch vụ trung gian, các bước tự làm, danh mục hồ sơ, mẫu tự kiểm tra có thể sao chép và cách tránh bị trả hồ sơ |
-| `search_startup_cases` | Tra cứu tình huống thực chiến khởi nghiệp AI | `topic?`, `keyword?`, `limit?` | Tổng hợp bài học thực tế về kiếm tiền độc lập tuyến đầu, kỹ thuật tối ưu chi phí và kiểm soát rủi ro, kèm liên kết bài gốc `/news/{slug}` |
-| `estimate_startup_plan` | Máy tính chi phí năm đầu khởi nghiệp AI | `city?`, `business_model?`, `stage?`, `monthly_yi?`, `team_size?` | So sánh trực tiếp tổng chi tiền mặt năm đầu giữa lộ trình thông thường và lộ trình tiết kiệm, mức đốt tiền hàng tháng, số đơn hàng hòa vốn và nhóm chính sách/hạn mức đám mây tham khảo không bảo đảm |
+| `search_opc_policies` | Xem chính sách OPC toàn quốc và phiếu điện toán | `city?`, `policy_type?`, `keyword?`, `verified_only?`, `compare_cities?`, `limit?` | Chính sách hỗ trợ OPC đang hiệu lực và phiếu điện toán/phiếu Token tại các địa phương, so sánh chéo nhiều thành phố, văn bản gốc chính thức và liên kết tệp đính kèm |
+| `search_opc_parks` | Xem khu công viên OPC toàn quốc và đánh giá | `city?`, `keyword?`, `gov_only?`, `supports_desk_registration?`, `limit?` | Chỗ làm việc miễn thuê, hỗ trợ đăng ký tại chỗ làm việc, hạ tầng điện toán đi kèm, vị trí chính xác và đánh giá từ người thuê thực tế |
+| `search_startup_cloud_credits` | Xem hạn mức hỗ trợ đám mây không cổ phần từ các công ty lớn | `region?`, `category?`, `self_funded_only?`, `keyword?`, `limit?` | 30 gói hỗ trợ khởi nghiệp AI và điện toán đám mây chính thức từ các công ty lớn trong và ngoài nước (hạn mức miễn cổ phần, điều kiện tự huy động và nộp đơn trực tiếp, cổng ứng tuyển chính thức) |
+| `search_startup_toolbox` | Xem hộp công cụ khởi nghiệp AI thời gian thực | `scene?`, `open_source_only?`, `free_only?`, `keyword?`, `limit?` | Kết nối trực tiếp thư viện hơn 6,900 phần mềm AI, lọc theo 6 nhóm tình huống phát triển độc lập với số sao thời gian thực, lựa chọn thay thế mã nguồn mở và giải pháp miễn phí |
+| `get_compliance_guide` | Xem thủ tục tư cách khởi nghiệp và tránh rủi ro | `topic?`, `stage?`, `scenario?`, `category?` | 22 hướng dẫn thực hành toàn vòng đời: phí chính thức so với giá trung gian, các bước tự thực hiện, danh sách hồ sơ, biểu mẫu tự kiểm tra có thể sao chép và tránh rủi ro khi bị từ chối |
+| `search_startup_cases` | Xem ví dụ thực chiến khởi nghiệp AI | `topic?`, `keyword?`, `limit?` | Tổng hợp kiếm tiền độc lập thực tế, thực hành kỹ thuật giảm chi phí và đánh giá lại kiểm soát rủi ro/tránh rủi ro, kèm liên kết bài gốc `/news/{slug}` |
+| `estimate_startup_plan` | Máy tính chi phí năm đầu khởi nghiệp AI | `city?`, `business_model?`, `stage?`, `monthly_yi?`, `team_size?` | So sánh thời gian thực tổng chi tiêu tiền mặt năm đầu giữa lộ trình thông thường và lộ trình tiết kiệm, mức đốt tiền hàng tháng, số đơn hòa vốn và nhóm tham chiếu chính sách không bảo đảm/hạn mức đám mây |
 
 </details>
 
 ---
-## Sau khi cài đặt, bạn có thể hỏi trực tiếp như sau
+## Sau khi cài đặt, bạn có thể hỏi trợ lý AI trực tiếp như sau
 
-Các câu hỏi dưới đây có thể sao chép trực tiếp cho Trợ lý AI đã kết nối với Skill / MCP của Mozhenzhen:
+Các câu hỏi dưới đây có thể sao chép trực tiếp cho trợ lý AI đã kết nối Skill / MCP của Mozhenzhen:
 
-1. **Kiểm định và so sánh giá Nhà cung cấp API**
-   > Hãy tra cứu giúp tôi giá tham chiếu chính thức của `Claude Opus 4.6` là bao nhiêu? Trong 30 ngày gần nhất, những Nhà cung cấp API nào đã vượt qua kiểm định trên Mozhenzhen có giá thực trả thấp hơn, kèm theo liên kết trang gốc.
-2. **Kiểm tra xem kênh hiện tại có bị mua đắt không**
-   > Tôi đang sử dụng `Claude Sonnet 4.6` tại một Nhà cung cấp API, hãy kiểm tra giúp tôi lịch sử kiểm định trong 30 ngày gần nhất của đơn vị này, đồng thời đánh giá xem mức giá hiện tại của tôi có đắt không.
-3. **Chọn gói lập trình theo tháng**
-   > Ngân sách hàng tháng của tôi dưới 100 Nhân dân tệ, cần hỗ trợ mua trực tiếp tại Trung Quốc, mức sử dụng khoảng 500 triệu Token mỗi tháng (tính theo tỷ lệ trúng bộ nhớ đệm 95%), hãy giúp tôi chọn một vài gói lập trình AI tiết kiệm.
-4. **Tìm hạn mức API miễn phí hôm nay và Relay miễn phí**
-   > Hôm nay có những hạn mức AI miễn phí chính thức nào hỗ trợ gọi API có thể nhận không? Tiện thể tìm giúp tôi vài Relay miễn phí vẫn đang mở đăng ký.
-5. **Tính toán chi phí khởi nghiệp AI và tài nguyên tính toán miễn phí từ các hãng lớn**
-   > Tôi là 1 cá nhân đang làm AI SaaS tại Hàng Châu, hãy dùng Mozhenzhen tính giúp tôi chi phí năm đầu tiên, so sánh ngang chính sách phiếu tài nguyên tính toán OPC của Bắc Kinh/Hàng Châu/Vũ Hán, đồng thời liệt kê các hạn mức đám mây từ các hãng lớn không yêu cầu cổ phần mà nhóm tự túc cá nhân có thể đăng ký trực tiếp.
+1. **Kiểm định và so sánh giá nhà cung cấp API**
+   > Giúp tôi tra giá tham chiếu chính thức của `Claude Opus 4.6` là bao nhiêu? Trong 30 ngày gần đây, những nhà cung cấp API đã được Mozhenzhen kiểm định có mức giá thực trả thấp hơn nào, kèm liên kết trang gốc.
+2. **Kiểm tra kênh hiện tại có mua đắt không**
+   > Tôi đang dùng `Claude Sonnet 4.6` tại một nhà cung cấp API, giúp tôi đối chiếu lịch sử kiểm định 30 ngày gần đây của nhà cung cấp này, tiện thể kiểm tra giá hiện tại của tôi có đắt không.
+3. **Chọn gói cước lập trình theo tháng**
+   > Ngân sách hàng tháng của tôi dưới 100 tệ, cần hỗ trợ mua trực tiếp trong nước, lượng dùng khoảng 500 triệu Token mỗi tháng (tính theo tỷ lệ trúng cache 95%), giúp tôi chọn vài gói cước AI lập trình đáng tiền.
+4. **Tìm hạn mức API miễn phí và relay miễn phí hôm nay**
+   > Hôm nay có những hạn mức AI miễn phí chính thức nào hỗ trợ gọi API có thể nhận? Tiện thể giúp tôi tìm vài relay miễn phí vẫn đang mở đăng ký.
+5. **Tính toán khởi nghiệp AI và tài nguyên tính toán miễn phí từ các ông lớn**
+   > Tôi khởi nghiệp AI SaaS một mình tại Hàng Châu, giúp tôi dùng Mozhenzhen tính chi phí năm đầu, so sánh chính sách voucher tính toán OPC của Bắc Kinh/Hàng Châu/Vũ Hán, rồi liệt kê các hạn mức cloud không cổ phần từ các ông lớn mà đội tự gây dựng có thể xin trực tiếp.
 
 ---
 
-## Ranh giới quyền riêng tư, tiêu chuẩn kiểm định và cơ chế đồng bộ
+## Ranh giới quyền riêng tư, tiêu chí kiểm định và đồng bộ
 
-- **Ranh giới không thông tin xác thực**: Kho lưu trữ này và MCP công khai tuyệt đối không yêu cầu API Key, Token hay mật khẩu tài khoản của bạn. Nếu bạn cần kiểm thử trực tiếp giao diện của một Nhà cung cấp API nào đó đang có, vui lòng truy cập trực tiếp phiên bản web [Kiểm định mô hình Mozhenzhen](https://mozhenzhen.com/vi/verify) hoặc sử dụng công cụ dòng lệnh mã nguồn mở độc lập [`mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli).
-- **Tiêu chuẩn kiểm định khách quan**: Quá trình kiểm định của Mozhenzhen dựa trên **lấy mẫu độc lập nhiều vòng** đối chiếu với **mẫu tham chiếu chính thức**. Kết quả trả về phân biệt nghiêm ngặt giữa "Chưa có mẫu kiểm định", "Không thể xác định" và "Không khớp danh tính"; khi phát hiện "Không khớp danh tính", hệ thống chỉ trình bày trung thực kết luận công khai, không suy đoán thiếu căn cứ về mô hình nền tảng và cũng không công khai đánh giá độ trễ hay độ ổn định của Nhà cung cấp API. Thông tin so sánh giá liên quan đến Hồng Kông, Ma Cao và Đài Loan đều được gắn nhãn theo tiêu chuẩn khu vực Trung Quốc.
-- **Cơ chế đồng bộ tự động**: [`skills/mozhenzhen/SKILL.md`](../../skills/mozhenzhen/SKILL.md) tự động đồng bộ hàng ngày qua `.github/workflows/sync-skill.yml` từ nguồn trang web chính thức `https://mozhenzhen.com/SKILL.md` (không tạo commit nếu không có thay đổi); kho lưu trữ chỉ giữ một tệp kỹ năng duy nhất tại đường dẫn tiêu chuẩn để đảm bảo việc cài đặt `npx skills add mozhenzhen/mozhenzhen-skill` gọn gàng và không xung đột.
+- **Ranh giới không cần thông tin xác thực**: Kho lưu trữ này và MCP công khai tuyệt đối không yêu cầu API Key, Token hay mật khẩu tài khoản của bạn. Nếu bạn cần kiểm tra thực tế một giao diện nhà cung cấp API hiện có, vui lòng truy cập trực tiếp trang web [Mozhenzhen Kiểm định mô hình](https://mozhenzhen.com/vi/verify) hoặc dùng công cụ dòng lệnh mã nguồn mở độc lập [`mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli).
+- **Tiêu chí kiểm định khách quan**: Kiểm định của Mozhenzhen dựa trên **lấy mẫu độc lập nhiều vòng** để đối chiếu với **mẫu chuẩn tham chiếu chính thức**. Kết quả trả về phân biệt rõ ràng giữa "chưa có mẫu kiểm định", "không thể đánh giá" và "sai lệch danh tính"; khi phát hiện "sai lệch danh tính" chỉ trình bày trung thực kết luận công khai, không suy đoán thiếu căn cứ về mô hình nền tảng, cũng không công khai điểm số độ trễ hay độ ổn định của nhà cung cấp API. Thông tin so sánh giá liên quan đến Hồng Kông, Ma Cao, Đài Loan đều được ghi chú theo tiêu chí khu vực Trung Quốc.
+- **Cơ chế đồng bộ tự động**: [`skills/mozhenzhen/SKILL.md`](../../skills/mozhenzhen/SKILL.md) đồng bộ tự động mỗi ngày từ nguồn chính thức `https://mozhenzhen.com/SKILL.md` thông qua `.github/workflows/sync-skill.yml` (không thay đổi thì không commit), kho lưu trữ chỉ giữ một tệp kỹ năng duy nhất tại đường dẫn chuẩn, đảm bảo cài đặt `npx skills add mozhenzhen/mozhenzhen-skill` sạch sẽ không xung đột.
 
 ---
 
 ## Hệ sinh thái mã nguồn mở Mozhenzhen
 
-| Kho lưu trữ / Cổng truy cập | Định vị | Tình huống áp dụng |
+| Kho lưu trữ / Điểm truy cập | Định vị | Tình huống áp dụng |
 | :--- | :--- | :--- |
-| **[`mozhenzhen/mozhenzhen`](https://github.com/mozhenzhen)** | Trang chủ thương hiệu | Tìm hiểu nhanh toàn bộ năng lực của Mozhenzhen, quy mô dữ liệu thời gian thực và cổng hợp tác đối tác mã nguồn mở |
-| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | Kho dữ liệu so sánh giá công khai đồng bộ hàng ngày | Tra cứu hoặc trích dẫn bản Markdown về so sánh giá gói lập trình, hạn mức miễn phí, Relay miễn phí, hỗ trợ đám mây từ các hãng lớn và giá đăng ký chính thức toàn cầu |
-| **[`mozhenzhen/mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli)** | Công cụ kiểm định dòng lệnh không phụ thuộc | Khởi chạy kiểm định mô hình bằng một dòng lệnh trên terminal, kiểm tra đầu vào ẩn cùng cách tính phí bộ nhớ đệm và so sánh hai nhà cung cấp trên cùng một màn hình |
-| **[`mozhenzhen.com/ai-assistant`](https://mozhenzhen.com/vi/ai-assistant)** | Kết nối trực quan và chạy thử trực tuyến | Trải nghiệm truy vấn MCP thời gian thực trực tuyến không cần cài đặt, xem hướng dẫn từng bước kèm hình ảnh cho các trình khách khác nhau |
+| **[`mozhenzhen/mozhenzhen`](https://github.com/mozhenzhen)** | Trang chủ thương hiệu | Nhanh chóng tìm hiểu toàn bộ năng lực của Mozhenzhen, quy mô dữ liệu thời gian thực và kênh hợp tác với đối tác mã nguồn mở |
+| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | Kho dữ liệu so sánh giá công khai đồng bộ hàng ngày | Tra cứu hoặc trích dẫn bảng so sánh giá gói cước lập trình định dạng Markdown, hạn mức miễn phí, relay miễn phí, hỗ trợ cloud từ các ông lớn và giá đăng ký chính thức toàn cầu |
+| **[`mozhenzhen/mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli)** | Công cụ kiểm định dòng lệnh không phụ thuộc | Một dòng lệnh trong terminal để phát động kiểm định mô hình, kiểm tra nhập ẩn và tính phí cache, đồng thời so sánh hai trang cùng màn hình |
+| **[`mozhenzhen.com/ai-assistant`](https://mozhenzhen.com/vi/ai-assistant)** | Kết nối giao diện đồ họa và chạy thử trực tuyến | Trải nghiệm trực tuyến truy vấn MCP thời gian thực không cần cài đặt, xem hướng dẫn từng bước bằng hình cho các ứng dụng khác nhau |
 
 ---
 
-## Đóng góp và giấy phép mã nguồn mở
+## Tham gia đóng góp và giấy phép mã nguồn mở
 
-- Phát hiện sai sót trong tài liệu, thay đổi trong cách kết nối trình khách hoặc muốn bổ sung bản dịch: hoan nghênh đọc [Hướng dẫn đóng góp](../../CONTRIBUTING.md) hoặc gửi [Issue phản hồi](../../.github/ISSUE_TEMPLATE/feedback.md).
-- Sửa lỗi dữ liệu công khai trên trang web hoặc bổ sung đầu mối: vui lòng truy cập trực tiếp [Phản hồi vấn đề Mozhenzhen](https://mozhenzhen.com/vi/feedback).
-- Mã nguồn và tài liệu của kho lưu trữ này được phát hành theo giấy phép mã nguồn mở [MIT License](../../LICENSE).
+- Phát hiện lỗi tài liệu, thay đổi phương thức kết nối ứng dụng hoặc muốn bổ sung bản dịch: hoan nghênh đọc [Hướng dẫn đóng góp](../../CONTRIBUTING.md) hoặc gửi [Issue phản hồi](../../.github/ISSUE_TEMPLATE/feedback.md).
+- Sửa lỗi hoặc bổ sung thông tin cho dữ liệu công khai trên trang web: vui lòng truy cập trực tiếp [Phản hồi vấn đề Mozhenzhen](https://mozhenzhen.com/vi/feedback).
+- Mã nguồn và tài liệu của kho lưu trữ này được mở nguồn theo [MIT License](../../LICENSE).

@@ -2,11 +2,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="../../assets/hero-intl-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="../../assets/hero-intl-light.png" />
-    <img alt="Mozhenzhen — Offizieller Agent Skill &amp; 22 schlüsselfreie Read-Only-MCP-Tools" src="../../assets/hero-intl-light.png" width="100%" />
+    <img alt="Mozhenzhen — offizieller Agent Skill und 22 schlüsselfreie, schreibgeschützte MCP-Tools" src="../../assets/hero-intl-light.png" width="100%" />
   </picture>
 </div>
 
-<h3 align="center">Bevor du KI kaufst: erst Mozhenzhen checken — Offizieller Agent Skill & 22 schlüssellose, schreibgeschützte öffentliche MCP-Tools</h3>
+<h3 align="center">Bevor du KI kaufst: erst Mozhenzhen checken — Offizieller Agent Skill & 22 schlüsselfreie, schreibgeschützte öffentliche MCPs</h3>
 
 <!-- mzz:lang-switcher:start -->
 <p align="center">
@@ -36,62 +36,62 @@
 
 <p align="center">
   <a href="https://mozhenzhen.com/de">Offizielle Website mozhenzhen.com</a> ·
-  <a href="https://github.com/mozhenzhen">GitHub-Startseite</a> ·
-  <a href="https://github.com/mozhenzhen/ai-pricing-and-free-quota">Öffentliches Preisvergleichs-Daten-Repository</a> ·
+  <a href="https://github.com/mozhenzhen">GitHub-Profil</a> ·
+  <a href="https://github.com/mozhenzhen/ai-pricing-and-free-quota">Öffentliches Tarifvergleichs-Daten-Repository</a> ·
   <a href="https://github.com/mozhenzhen/mozhenzhen-skill"><strong>Agent Skill & MCP</strong></a> ·
-  <a href="https://github.com/mozhenzhen/mozhenzhen-cli">CLI zur Modellprüfung</a>
+  <a href="https://github.com/mozhenzhen/mozhenzhen-cli">Modellprüfung per CLI</a>
 </p>
 
 ---
 
-Das offiziell von **[Mozhenzhen](https://mozhenzhen.com/de)** gepflegte Repository für den Agent Skill (`SKILL.md`) und den öffentlichen, schreibgeschützten MCP-Zugang. Nach der Einrichtung kann dein Coding-Assistent oder Chat-KI-Assistent direkt die öffentlichen Daten von Mozhenzhen abfragen – ohne Registrierung, ohne Login, ohne jemals nach einem API-Key zu fragen – und jede Antwort enthält einen überprüfbaren Original-Link auf `mozhenzhen.com`.
+**[Mozhenzhen](https://mozhenzhen.com/de)** ist das offiziell gepflegte Repository für den Agent Skill (`SKILL.md`) und den öffentlichen schreibgeschützten MCP-Zugang. Nach der Installation können dein Coding-Assistent oder deine Chat-KI die öffentlichen Daten von Mozhenzhen direkt abfragen – ohne Registrierung, ohne Login und ohne jemals nach einem API Key zu fragen. Jede Schlussfolgerung enthält einen nachprüfbaren Link zur Originalseite auf `mozhenzhen.com`.
 
-> **Neutrale Position**: Kostenlos für Nutzer · Verkauft selbst keine KI-Dienste · Keine bezahlten Rankings · Überprüfbare Quellen
+> **Neutrale Haltung**: Für Nutzer kostenlos · verkauft selbst keine KI-Dienste · Rankings sind nicht käuflich · Quellen nachprüfbar
 
 ---
 
-## In 3 Sekunden verstanden: Was deine KI nach der Einrichtung direkt für dich prüfen kann
+## In 3 Sekunden verstanden: Was deine KI nach der Installation direkt für dich nachschlagen kann
 
-| Prüfung & API-Provider-Preisvergleich | Tarife & globale offizielle Abos | Tägliche Gratis-Kontingente & Gratis-Relays | KI-Startups & Rechenleistungsförderung |
+| Modellprüfung & API-Provider-Vergleich | Tarife & offizielle Abos weltweit | Tägliche KI-Gratisangebote & Gratis-Relays | KI-Startups & Rechenleistungsförderung |
 | :--- | :--- | :--- | :--- |
-| Deckt **10.900+** API-Provider und **1.300+** öffentliche Modellprofile ab. Prüft die Verifizierungsprotokolle der letzten 30 Tage sowie offizielle Preise im Vergleich zu effektiven API-Provider-Preisen und Cache-Preisen, um zu erkennen, ob dein aktueller Kanal zu teuer ist. | Vergleicht **141** verfügbare Monats- und Coding-Tarife (berechnet nach Budget, monatlichem Verbrauch und 0 %/50 %/95 %/99 % Cache-Trefferrate) sowie Preise für offizielle Abos und Gutscheine in verschiedenen Regionen weltweit. | Ruft in Echtzeit **124** offizielle kostenlose KI-Kontingente und **102** kostenlose Gratis-Relays ab, inklusive Aktualisierungszyklus, verfügbarer Modelle, Prüf- und Ablaufdatum sowie offiziellem Einlöse-Link. | Umfasst **30** eigenkapitalfreie Startup-Cloud-Guthaben großer Anbieter, ein Verzeichnis mit **6.900+** KI-Software-Tools, **22** Leitfäden zu Startup-Zertifizierungen, nationale OPC-Förderparks sowie einen Kostenrechner für das erste Jahr. |
+| Deckt **10.900+** API-Provider und **1.300+** öffentliche Modellprofile ab. Prüft die Modellprüfungsaufzeichnungen der letzten 30 Tage, offizielle Preise vs. tatsächlich gezahlte API-Provider-Preise und Cache-Preise und zeigt, ob der aktuelle Kanal zu teuer ist. | Vergleicht **141** im Verkauf befindliche Monats- und Coding-Tarife (Berechnung nach Budget, monatlichem Verbrauch und Cache-Trefferquoten von 0 %/50 %/95 %/99 %) und stellt offizielle Abos sowie Gutscheinpreise in Regionen weltweit gegenüber. | Ruft in Echtzeit **124** offizielle kostenlose KI-Kontingente und **102** kostenlose Gratis-Relays ab, inklusive Aktualisierungszyklus, verfügbarer Modelle, Prüf- und Ablaufdatum sowie offiziellem Bezugslink. | Umfasst **30** Cloud-Guthaben ohne Equity-Beteiligung großer Anbieter für Startups, **6.900+** KI-Software-Toolboxen, **22** Leitfäden zur Beantragung von Startup-Qualifikationen, landesweite OPC-Politikparks und einen Erstjahreskosten-Rechner. |
 
 ---
 
-## Schnelleinstieg
+## Schnellstart
 
-### Option 1: Offiziellen Agent Skill installieren (empfohlen für Coding-Assistenten)
+### Weg 1: Offiziellen Agent Skill installieren (empfohlen für Coding-Assistenten)
 
-Geeignet für Claude Code, Cursor, Codex, OpenClaw, Windsurf, Antigravity und andere Clients, die den Agent-Skills-Standard unterstützen:
+Geeignet für Clients, die den Agent-Skills-Standard unterstützen, etwa Claude Code, Cursor, Codex, OpenClaw, Windsurf und Antigravity:
 
 ```bash
 npx skills add mozhenzhen/mozhenzhen-skill
 ```
 
-### Option 2: Direkte Verbindung zum schlüssellosen, schreibgeschützten MCP (Streamable HTTP)
+### Weg 2: Direktverbindung zum schlüsselfreien, schreibgeschützten MCP (Streamable HTTP)
 
-Mit MCP kann dein KI-Assistent im Gespräch automatisch öffentliche Echtzeit-Abfragen starten – ganz ohne Authentifizierungsschlüssel:
+Mit MCP kann dein KI-Assistent im Dialog automatisch Echtzeit-Abfragen öffentlicher Daten starten, ganz ohne Authentifizierungsschlüssel:
 
-- **Öffentlicher, schreibgeschützter Endpunkt**: `https://mozhenzhen.com/api/mzz/mcp`
-- **Grafische Anleitung & Online-Test ohne Installation**: <https://mozhenzhen.com/de/ai-assistant>
+- **Öffentlicher schreibgeschützter Endpoint**: `https://mozhenzhen.com/api/mzz/mcp`
+- **Grafische Anleitung und Online-Test ohne Installation**: <https://mozhenzhen.com/de/ai-assistant>
 
 ---
 
-## Konfiguration für gängige Clients (Copy & Paste)
+## Einbindung in gängige Clients (kopieren und loslegen)
 
 ### Claude Code
 
 ```bash
-# 1. 安装 Agent Skill（或手动写入 ~/.claude/skills/mozhenzhen/SKILL.md）
+# 1. Agent Skill installieren (oder manuell in ~/.claude/skills/mozhenzhen/SKILL.md schreiben)
 npx skills add mozhenzhen/mozhenzhen-skill
 
-# 2. 添加免密钥只读 MCP 服务器
+# 2. Schlüsselfreien, schreibgeschützten MCP-Server hinzufügen
 claude mcp add --transport http mozhenzhen https://mozhenzhen.com/api/mzz/mcp
 ```
 
 ### Cursor
 
-Führe zuerst `npx skills add mozhenzhen/mozhenzhen-skill` aus und füge dann unter **Settings > Tools & MCP** in Cursor (oder in der Projektdatei `.cursor/mcp.json`) Folgendes hinzu:
+Führe zuerst `npx skills add mozhenzhen/mozhenzhen-skill` aus und füge dann in Cursor unter **Settings > Tools & MCP** (oder in der Projekt-`.cursor/mcp.json`) Folgendes hinzu:
 
 ```json
 {
@@ -106,14 +106,14 @@ Führe zuerst `npx skills add mozhenzhen/mozhenzhen-skill` aus und füge dann un
 ### Codex
 
 ```bash
-# 1. 安装 Agent Skill（也可 curl 下载至 ~/.codex/skills/mozhenzhen/SKILL.md）
+# 1. Agent Skill installieren (alternativ mit curl nach ~/.codex/skills/mozhenzhen/SKILL.md herunterladen)
 npx skills add mozhenzhen/mozhenzhen-skill
 
-# 2. 添加免密钥只读 MCP 服务器
+# 2. Schlüsselfreien, schreibgeschützten MCP-Server hinzufügen
 codex mcp add mozhenzhen --url https://mozhenzhen.com/api/mzz/mcp
 ```
 
-Falls du dies manuell in `~/.codex/config.toml` eintragen möchtest:
+Wenn du `~/.codex/config.toml` manuell befüllen möchtest:
 
 ```toml
 [mcp_servers.mozhenzhen]
@@ -123,21 +123,21 @@ url = "https://mozhenzhen.com/api/mzz/mcp"
 ### OpenClaw
 
 ```bash
-# 方式 A：通过标准 Skills CLI 安装
+# Variante A: Installation über die Standard Skills CLI
 npx skills add mozhenzhen/mozhenzhen-skill
 
-# 方式 B：直接从官网源写入本地技能目录
+# Variante B: direkt von der offiziellen Quelle in das lokale Skill-Verzeichnis schreiben
 mkdir -p ~/.openclaw/skills/mozhenzhen && curl -fsSL https://mozhenzhen.com/SKILL.md -o ~/.openclaw/skills/mozhenzhen/SKILL.md
 ```
 
-Wenn in OpenClaw das MCP-Client-Plugin aktiviert ist, richte den Remote-Streamable-HTTP-Endpunkt einfach direkt auf `https://mozhenzhen.com/api/mzz/mcp` (kein Auth-Header erforderlich).
+Wenn du in OpenClaw das MCP-Client-Plugin aktiviert hast, richte den Remote-Streamable-HTTP-Endpoint einfach auf `https://mozhenzhen.com/api/mzz/mcp` (keine Authentifizierungs-Header nötig).
 
 <details>
-<summary>Weitere Clients (Cherry Studio / allgemeines Streamable HTTP / Alltags-Chat-KI / Fallback ohne MCP)</summary>
+<summary>Weitere Clients (Cherry Studio / generisches Streamable HTTP / Alltags-Chat-KI / Fallback ohne MCP)</summary>
 
-#### 1. Cherry Studio & allgemeine Streamable-HTTP-MCP-Clients
+#### 1. Cherry Studio und generische Streamable-HTTP-MCP-Clients
 
-Wähle in den MCP-Einstellungen des Clients den Typ **Streamable HTTP** und gib die Adresse `https://mozhenzhen.com/api/mzz/mcp` ein – ein Schlüssel ist nicht erforderlich. Clients mit JSON-Import können direkt Folgendes verwenden:
+Wähle in den MCP-Einstellungen des Clients den Typ **Streamable HTTP**, trage die Adresse `https://mozhenzhen.com/api/mzz/mcp` ein und lasse das Schlüsselfeld leer. Clients mit JSON-Import können direkt Folgendes verwenden:
 
 ```json
 {
@@ -151,26 +151,26 @@ Wähle in den MCP-Einstellungen des Clients den Typ **Streamable HTTP** und gib 
 
 #### 2. Alltags-Chat-KI (ChatGPT / Kimi / Doubao / Claude usw.)
 
-Lade [`https://mozhenzhen.com/SKILL.md`](https://mozhenzhen.com/SKILL.md) (oder [`skills/mozhenzhen/SKILL.md`](../../skills/mozhenzhen/SKILL.md) aus diesem Repository) herunter und lade die Datei in das Chatfenster hoch, oder sende den folgenden Prompt direkt an eine KI mit Webzugriff:
+Lade [`https://mozhenzhen.com/SKILL.md`](https://mozhenzhen.com/SKILL.md) (oder [`skills/mozhenzhen/SKILL.md`](../../skills/mozhenzhen/SKILL.md) aus diesem Repository) herunter und lade sie in das Chatfenster hoch, oder sende direkt die folgende Anleitung an eine KI mit Internetzugriff:
 
-> Bitte lies zuerst die Anleitung in `https://mozhenzhen.com/SKILL.md`. Wenn ich dich künftig nach der Echtheit von API-Providern, Modellpreisen, Monatstarifen, Preisvergleichen für offizielle Abos, kostenlosen KI-Kontingenten oder Startup-Cloud-Förderungen großer Anbieter frage, schlage gemäß dieser Anleitung die öffentlichen Daten von Mozhenzhen nach und füge jeder Schlussfolgerung den Original-Link zur Website bei.
+> Bitte lies zuerst die Nutzungsanleitung in `https://mozhenzhen.com/SKILL.md`. Wenn ich künftig nach der Echtheit von API-Providern, Modellpreisen, Monatstarifen, Preisvergleichen offizieller Abos, kostenlosen KI-Kontingenten oder Cloud-Förderung großer Anbieter für Startups frage, hilf mir bitte anhand dieser Anleitung, die öffentlichen Daten von Mozhenzhen nachzuschlagen, und hänge an jede Schlussfolgerung den Link zur Originalseite auf der offiziellen Website an.
 
-#### 3. Manueller Skill-Download & HTTP-/Markdown-Fallback ohne MCP
+#### 3. Skill manuell herunterladen und HTTP-/Markdown-Fallback ohne MCP
 
 ```bash
-# 手动下载到 Claude Code（Codex 将 .claude 替换为 .codex）
+# Manuell nach Claude Code herunterladen (bei Codex .claude durch .codex ersetzen)
 mkdir -p ~/.claude/skills/mozhenzhen && curl -fsSL https://mozhenzhen.com/SKILL.md -o ~/.claude/skills/mozhenzhen/SKILL.md
 
-# 未装 MCP 时可直接通过 JSON-RPC HTTP 试跑（单次 batch 上限 3 条）
+# Ohne installiertes MCP direkt per JSON-RPC HTTP testen (max. 3 Einträge pro Batch)
 curl -fsSL -X POST https://mozhenzhen.com/api/mzz/mcp \
   -H "Content-Type: application/json" \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"compare_model_prices","arguments":{"model":"claude-opus-4-6","limit":5}}}'
 ```
 
-Wenn dein Client nur Webseiten lesen kann, kannst du auch direkt auf die reinen Markdown-Begleitseiten und den Gesamtindex der Website zugreifen:
+Wenn der Client nur Webseiten lesen kann, kannst du auch direkt die reinen Markdown-Begleitseiten und den Site-Index aufrufen:
 
 - Begleitdokumente der Entitätsseiten: `/models/{slug}.md`, `/providers/{slug}.md`, `/relay-market/{brand}.md`, `/software/{slug}.md`, `/plans/{slug}.md`, `/wool/{slug}.md`, `/guides/{slug}.md`, `/ai-accounts/providers/{id}.md`, `/ai-accounts/official-prices/{product}/{plan}.md`, `/ai-accounts/gift-cards/{brand}/{region}.md`
-- Website-Index: `https://mozhenzhen.com/llms.txt` und `https://mozhenzhen.com/llms-full.txt`
+- Site-Index: `https://mozhenzhen.com/llms.txt` und `https://mozhenzhen.com/llms-full.txt`
 
 </details>
 
@@ -180,100 +180,100 @@ Wenn dein Client nur Webseiten lesen kann, kannst du auch direkt auf die reinen 
 
 ```mermaid
 flowchart LR
-    A["Dein KI-Assistent<br/>Claude Code / Cursor / Codex / OpenClaw"] --> B["SKILL.md Skill-Anleitung<br/>Abfrage-Workflow & objektive Kriterien"]
+    A["Dein KI-Assistent<br/>Claude Code / Cursor / Codex / OpenClaw"] --> B["SKILL.md-Skillbeschreibung<br/>Abfrage-Workflow und objektive Bewertungsmaßstäbe"]
     A --> C["Schlüsselfreier MCP-Endpunkt<br/>POST /api/mzz/mcp"]
-    B -. 引导按场景组合调用 .-> C
-    C --> D["Mozhenzhen Öffentliches Read-Only-Replikat<br/>22 Tools (15 Kern + 7 Startups)"]
-    D --> E["Strukturierte Ergebnisse & Quelllinks<br/>https://mozhenzhen.com/..."]
+    B -.->|"Anleitung zur szenariobasierten Kombination von Aufrufen"| C
+    C --> D["Mozhenzhen öffentliches schreibgeschütztes Replikat<br/>22 Tools (15 Kern + 7 KI-Startups)"]
+    D --> E["Strukturierte Ergebnisse und Links zu den Originalseiten<br/>https://mozhenzhen.com/..."]
 ```
 
 ---
-## 22 schlüsselfreie, schreibgeschützte MCP-Tools
+## Liste der 22 schlüsselfreien schreibgeschützten MCP-Tools
 
-Derzeit öffentlich verfügbar sind **22 schreibgeschützte Tools** (Protokollversion `2025-06-18` / `2025-03-26` / `2024-11-05`, über `GET https://mozhenzhen.com/api/mzz/mcp` lässt sich die Echtzeit-JSON-Liste direkt abrufen):
+Derzeit sind **22 schreibgeschützte Tools** öffentlich verfügbar (Protokollversion `2025-06-18` / `2025-03-26` / `2024-11-05`; über `GET https://mozhenzhen.com/api/mzz/mcp` lässt sich die Live-JSON-Liste direkt abrufen):
 
 | Gruppe | Anzahl | Abgedeckte Inhalte (Kurzfassung) |
 | :--- | :---: | :--- |
-| **Kernbewertungs- und Preisvergleichstools** | **15 Tools** | API-Provider-Filter/Profile/Modellprüfung, Preisvergleich tatsächlich gezahlter Modellpreise, Selbsttest „zu teuer?“, API-Provider-Marktindex, Vergleich von Monats- und Coding-Tarifen, Vergleich globaler offizieller Abos und Gutscheine, tägliche Gratis-Kontingente, Gratis-Relays, aktuelle Preissenkungen und Warnhinweise, Konten und Nutzungsleitfäden |
-| **KI-Startup- und Rechenleistungsressourcen-Tools** | **7 Tools** | Landesweiter OPC-Politikvergleich und Vergleich von Compute-Gutscheinen in mehreren Städten, OPC-Parks und mietfreie Arbeitsplätze, 30 Cloud-Guthaben-Pakete großer Tech-Unternehmen für Startups ohne Eigenkapitalbeteiligung, 6.900+ KI-Software-Toolbox, 22 Leitfäden zu Startup-Qualifikationen, Praxisbeispiele für KI-Startups, Rechner für Erstjahreskosten und Ersparnisse |
+| **Kernbewertungs- und Preisvergleichstools** | **15** | Filter/Profile/Modellprüfung von API-Providern, Preisvergleich zu tatsächlich gezahlten Modellpreisen, Selbsttest „zu teuer?“, Marktindex für API-Provider, Vergleich von Monats- und Coding-Tarifen, Vergleich globaler offizieller Abos und Gutscheine, tägliche Gratisangebote, Gratis-Relays, aktuelle Preissenkungen und Warnhinweise, Konten- und Nutzungsleitfäden |
+| **KI-Startup- und Rechenleistungsressourcen-Tools** | **7** | Nationale OPC-Richtlinien und Rechenleistungsgutscheine im Städtevergleich, OPC-Campus und mietfreie Arbeitsplätze, 30 Cloud-Kontingente großer Tech-Unternehmen für Gründungen ohne Equity, Toolbox mit 6.900+ KI-Softwarelösungen, 22 Leitfäden zu Gründungsqualifikationen, Praxisbeispiele für KI-Startups, Rechner für Erstjahreskosten und Ersparnisse |
 
 <details>
-<summary>Aufklappen: Kernbewertung, Preisvergleich, Gratis-Kontingente und Nutzungsleitfäden (15 Tools)</summary>
+<summary>Aufklappen: Kernbewertung, Preisvergleiche, Gratisangebote und Nutzungsleitfäden (15 Tools)</summary>
 
-| Toolname | Einsatzszenario | Wichtige Eingabeparameter | Zentrale Rückgabewerte |
+| Toolname | Anwendungsfall | Wichtige Eingabeparameter | Wichtige Rückgabewerte |
 | :--- | :--- | :--- | :--- |
-| `search_providers` | Seriöse API-Provider finden | `keyword?`, `brand?`, `operating?`, `min_pass_rate?`, `sort?`, `limit?` | Anbieterliste, Betriebsstatus, Anzahl abgedeckter Modelle, Bestehensquote der Modellprüfung, Preisreferenzen und Link zur Startseite |
-| `get_provider_detail` | Profil eines einzelnen API-Providers abrufen | `query` (Pflicht), `price_limit?` | Betriebsstatus, verifizierte offizielle Website, tatsächlich gezahlte Preise repräsentativer Modelle (Gruppe/Kanal/Cache-Preis/Beobachtungstag), Modellprüfungen der letzten 30 Tage, Reputation und Risikohinweise |
-| `check_provider_verification` | Prüfprotokolle von API-Providern abrufen | `query` (Pflicht) | Bestehensquote der Modellprüfung in den letzten 30 Tagen und kumuliert, Anzahl Identitätsabweichungen und Link zum letzten öffentlichen Prüfbericht |
-| `compare_model_prices` | Tatsächlich gezahlte Modellpreise vergleichen | `model` (Pflicht), `limit?` | Vergleich des offiziellen Referenzpreises mit den tatsächlich gezahlten Preisen von API-Providern, die in den letzten 30 Tagen die Modellprüfung bestanden haben (Gruppe, Kanal, Cache-Lese-/Schreibpreis, Preisniveau in % des offiziellen Preises, Beobachtungstag) |
-| `check_price_fairness` | Prüfen, ob der aktuelle Kanal zu teuer ist | `provider` (Pflicht), `model` (Pflicht) | Vergleich von aktuellem Preis, niedrigstem Preis unter in den letzten 30 Tagen geprüften API-Providern und offiziellem Referenzpreis; liefert eine klare Einschätzung und Alternativlinks |
-| `get_relay_market_prices` | Marktlage bei API-Providern abrufen | `brand?`, `model?`, `limit?` | Nach Marke oder Modell: medianes Preisniveau der Kanäle in % des offiziellen Preises, Veränderung der letzten 7 Tage und Anzahl aktiver Anbieter |
-| `compare_subscription_plans` | Monats- und Coding-Tarife vergleichen | `model?`, `keyword?`, `domestic_only?`, `max_price_cny?`, `monthly_yi?`, `cache_percent?`, `night_only?`, `include_team?`, `sort?`, `limit?` | Nutzt denselben Datensatz und dieselbe Gesamtbewertung wie die offizielle Website; berechnet verfügbare Token pro Monat und Kosten pro 100 Mio. Token nach Modell und Cache-Trefferquote (0 %/50 %/95 %/99 %) |
-| `compare_official_subscription_prices` | Offizielle Abos global nach Region vergleichen | `product?`, `plan?`, `region?`, `channel?`, `limit?` | In den letzten 7 Tagen verifizierte offizielle Abopreise nach Ländern und Regionen (offizielle Website / App Store / Google Play) und Rangliste in RMB umgerechnet |
-| `compare_gift_card_prices` | Globale Gutscheine vergleichen | `brand?`, `region?`, `denomination?`, `limit?` | Apple-/Google-Play-Direktaufladung und Nennwerte öffentlicher Kanäle, tatsächlich gezahlter Preis, RMB-Umrechnung und Zahlungsmethoden |
-| `list_daily_wool` | Tägliche offizielle Gratis-Kontingente abrufen | `cycle?`, `api_only?`, `limit?` | Aktualisierungszyklus, geschätzter Wert, verfügbare Modelle, Verifizierungs- und Ablaufdatum, offizieller Zugang und Tutorial-Link |
-| `list_free_relays` | Kostenlose Gratis-Relays finden | `keyword?`, `open_only?`, `limit?` | Status der offenen Registrierung, verfügbare Modelle, Kontingente und Einschränkungen sowie Link zur Detailseite auf der Website |
-| `get_daily_updates` | Aktuelle Preissenkungen und Warnhinweise ansehen | `days?` (1–7), `kind?`, `limit?` | Öffentliche Ereignisse der letzten 1–7 Tage: Preissenkungen von API-Providern, festgestellte Identitätsabweichungen und Hinweise auf Betriebseinstellungen |
-| `search_account_guides` | Konten- und Nutzungsleitfäden durchsuchen | `keyword?`, `kind?`, `limit?` | Zusammenfassungen von Markenhandbüchern und allgemeinen Einträgen, zentrale Punkte zur Vermeidung von Kontosperren und zur Compliance, Prüfdatum und `/guides/{slug}`-Link |
-| `get_account_guide` | Einen einzelnen Nutzungsleitfaden lesen | `slug` (Pflicht) | Kernaussagen, Tarifstufen, Routenvergleich, häufige Fehlerbehebung und Link zur Begleitseite `.md` |
+| `search_providers` | Verlässliche API-Provider finden | `keyword?`, `brand?`, `operating?`, `min_pass_rate?`, `sort?`, `limit?` | Site-Liste, Betriebsstatus, Anzahl abgedeckter Modelle, Bestehensquote der Modellprüfung, Preisreferenz und Link zur Startseite |
+| `get_provider_detail` | Profil eines einzelnen API-Providers abrufen | `query` (Pflicht), `price_limit?` | Betriebsstatus, verifizierte offizielle Website, tatsächlich gezahlte Preise repräsentativer Modelle (Gruppe/Kanal/Cache-Preis/Beobachtungsdatum), Modellprüfungen der letzten 30 Tage, Reputation und Risikohinweise |
+| `check_provider_verification` | Modellprüfungsprotokolle eines API-Providers abrufen | `query` (Pflicht) | Bestehensquote der Modellprüfung für die letzten 30 Tage und kumuliert, Anzahl der Identitätsabweichungen und Link zum letzten öffentlichen Prüfbericht |
+| `compare_model_prices` | Tatsächlich gezahlte Modellpreise vergleichen | `model` (Pflicht), `limit?` | Vergleich des offiziellen Referenzpreises mit den tatsächlich gezahlten Preisen von API-Providern, die in den letzten 30 Tagen die Modellprüfung bestanden haben (Gruppe, Kanal, Cache-Lese-/Schreibpreis, Preisniveau in % des offiziellen Preises, Beobachtungsdatum) |
+| `check_price_fairness` | Prüfen, ob der aktuelle Kanal zu teuer ist | `provider` (Pflicht), `model` (Pflicht) | Vergleicht aktuellen Preis, niedrigsten Preis geprüfter Anbieter der letzten 30 Tage und offiziellen Referenzpreis; liefert eine klare Einschätzung und Alternativlinks |
+| `get_relay_market_prices` | Marktlage bei API-Providern abrufen | `brand?`, `model?`, `limit?` | Gibt je nach Marke oder Modell den Median der Kanäle als Prozent des offiziellen Preises, die Veränderung der letzten 7 Tage und die Anzahl aktiver Anbieter zurück |
+| `compare_subscription_plans` | Monats- und Coding-Tarife vergleichen | `model?`, `keyword?`, `domestic_only?`, `max_price_cny?`, `monthly_yi?`, `cache_percent?`, `night_only?`, `include_team?`, `sort?`, `limit?` | Nutzt dieselben Daten und Gesamtbewertungen wie die Website und berechnet verfügbare Token pro Monat sowie Kosten pro 100 Mio. Token nach Modell und Cache-Trefferquote (0%/50%/95%/99%) |
+| `compare_official_subscription_prices` | Offizielle Abos im regionalen Vergleich | `product?`, `plan?`, `region?`, `channel?`, `limit?` | In den letzten 7 Tagen geprüfte offizielle Abopreise nach Ländern und Regionen (Website / App Store / Google Play) und Rangfolge in Renminbi (CNY) umgerechnet |
+| `compare_gift_card_prices` | Gutscheine weltweit vergleichen | `brand?`, `region?`, `denomination?`, `limit?` | Nennwert, tatsächlich gezahlter Preis, Umrechnung in Renminbi (CNY) und Zahlungsmethoden für offizielle Direktaufladungen und öffentliche Kanäle bei Apple / Google Play |
+| `list_daily_wool` | Tägliche offizielle Gratisangebote abrufen | `cycle?`, `api_only?`, `limit?` | Aktualisierungszyklus, geschätzter Wert, verfügbare Modelle, Prüf- und Ablaufdatum, offizieller Bezugsweg und Link zur Anleitung |
+| `list_free_relays` | Kostenlose Gratis-Relays finden | `keyword?`, `open_only?`, `limit?` | Registrierungsstatus, verfügbare Modelle, Angaben zu Kontingenten und Einschränkungen sowie Link zur Detailseite auf der Website |
+| `get_daily_updates` | Aktuelle Preissenkungen und Warnhinweise ansehen | `days?` (1–7), `kind?`, `limit?` | Öffentliche Entwicklungen der letzten 1–7 Tage: Preissenkungen bei API-Providern, festgestellte Identitätsabweichungen und Warnungen vor Betriebseinstellungen |
+| `search_account_guides` | Konten- und Nutzungsleitfäden durchsuchen | `keyword?`, `kind?`, `limit?` | Kurzzusammenfassungen von Markenhandbüchern und allgemeinen Einträgen, wichtige Hinweise zur Vermeidung von Kontosperren und Compliance, Prüfdatum und Link zu `/guides/{slug}` |
+| `get_account_guide` | Einzelnen Nutzungsleitfaden lesen | `slug` (Pflicht) | Kernaussagen, Tarifstufen, Routenvergleich, häufige Fehlerbehebung und Link zur Begleitseite von `.md` |
 | `search_account_market` | Öffentliche Konten- und Aufladepreise abrufen | `kind?`, `brand?`, `keyword?`, `buy_method?`, `limit?` | Preise öffentlich angebotener Produkte, Laufzeit, Erfüllung der Garantievorgaben oder Link zum öffentlichen Anbieterprofil |
 
 </details>
 
 <details>
-<summary>Aufklappen: KI-Startups, OPC-Politik und Cloud-Compute-Förderung (7 Tools)</summary>
+<summary>Aufklappen: KI-Startups, OPC-Richtlinien und Cloud-Rechenleistungsförderung (7 Tools)</summary>
 
-| Toolname | Einsatzszenario | Wichtige Eingabeparameter | Zentrale Rückgabewerte |
+| Toolname | Anwendungsfall | Wichtige Eingabeparameter | Wichtige Rückgabewerte |
 | :--- | :--- | :--- | :--- |
-| `search_opc_policies` | Landesweite OPC-Politik und Compute-Gutscheine abrufen | `city?`, `policy_type?`, `keyword?`, `verified_only?`, `compare_cities?`, `limit?` | Aktuelle OPC-Förderpolitiken und Compute-/Token-Gutscheine vor Ort, Städtevergleich, Links zu offiziellen Originaldokumenten und Anhängen |
-| `search_opc_parks` | Landesweite OPC-Parks und Reputation abrufen | `city?`, `keyword?`, `gov_only?`, `supports_desk_registration?`, `limit?` | Mietfreie Arbeitsplätze, Unterstützung bei der Firmenregistrierung am Arbeitsplatz, Compute-Ausstattung, genaue Lage und echte Bewertungen von Mietern |
-| `search_startup_cloud_credits` | Cloud-Förderkontingente großer Tech-Unternehmen ohne Eigenkapitalbeteiligung abrufen | `region?`, `category?`, `self_funded_only?`, `keyword?`, `limit?` | 30 offizielle KI- und Cloud-Compute-Förderpakete großer in- und ausländischer Tech-Unternehmen für Startups (Kontingente ohne Eigenkapitalbeteiligung, Voraussetzungen für direkte Bewerbung mit Eigenmitteln und offizielle Antragswege) |
-| `search_startup_toolbox` | Echtzeit-Toolbox für KI-Startups abrufen | `scene?`, `open_source_only?`, `free_only?`, `keyword?`, `limit?` | Direkte Anbindung an eine Bibliothek mit 6.900+ KI-Softwareprodukten; Filterung nach Echtzeit-Sternen, Open-Source-Alternativen und Gratisoptionen in 6 unabhängigen Entwicklungs-Szenarien |
-| `get_compliance_guide` | Qualifikationsverfahren für Startups und Fallstricke abrufen | `topic?`, `stage?`, `scenario?`, `category?` | 22 praxisnahe Leitfäden über den gesamten Zyklus: amtliche Gebühren vs. Vermittlerpreise, Selbstbedienungsschritte, Unterlagenlisten, kopierbare Selbstprüfungsvorlagen und Vermeidung von Ablehnungen |
-| `search_startup_cases` | Praxisbeispiele für KI-Startups abrufen | `topic?`, `keyword?`, `limit?` | Aggregiert Berichte zu unabhängiger Monetarisierung, Kostensenkung in der Praxis und Risikokontrolle, mit `/news/{slug}`-Originallinks |
-| `estimate_startup_plan` | Rechner für Erstjahreskosten von KI-Startups | `city?`, `business_model?`, `stage?`, `monthly_yi?`, `team_size?` | Echtzeitvergleich der gesamten Barausgaben im ersten Jahr zwischen konventionellem und kostensparendem Weg, monatliche Burn-Rate, Anzahl Aufträge bis Break-even und Referenzpool für nicht garantierte Förder-/Cloud-Kontingente |
+| `search_opc_policies` | Nationale OPC-Richtlinien und Rechenleistungsgutscheine abrufen | `city?`, `policy_type?`, `keyword?`, `verified_only?`, `compare_cities?`, `limit?` | Laufende OPC-Förderrichtlinien und Rechenleistungs-/Token-Gutscheine nach Region, Vergleich über mehrere Städte, Links zu offiziellen Originaltexten und Anhängen |
+| `search_opc_parks` | OPC-Campus und Reputation abrufen | `city?`, `keyword?`, `gov_only?`, `supports_desk_registration?`, `limit?` | Mietfreie Arbeitsplätze, Unterstützung bei der Anmeldung am Arbeitsplatz, Rechenleistungsinfrastruktur, genaue Standorte und echte Bewertungen von ansässigen Unternehmen |
+| `search_startup_cloud_credits` | Cloud-Förderkontingente großer Tech-Unternehmen ohne Equity abrufen | `region?`, `category?`, `self_funded_only?`, `keyword?`, `limit?` | 30 offizielle KI- und Cloud-Rechenleistungs-Förderpakete großer Tech-Unternehmen aus dem In- und Ausland (Kontingente ohne Equity, Voraussetzungen für die Direktbewerbung mit Eigenmitteln und offizielle Antragswege) |
+| `search_startup_toolbox` | Live-Toolbox für KI-Startups abrufen | `scene?`, `open_source_only?`, `free_only?`, `keyword?`, `limit?` | Direkter Zugriff auf eine Bibliothek mit 6.900+ KI-Softwarelösungen; filtert nach sechs unabhängigen Entwicklungsszenarien Live-Sterne, Open-Source-Alternativen und kostenlose Lösungen |
+| `get_compliance_guide` | Gründungsqualifikationen und Fallstricke abrufen | `topic?`, `stage?`, `scenario?`, `category?` | 22 praxisnahe Leitfäden über den gesamten Zyklus: amtliche Gebühren vs. Vermittlerpreise, Schritte zur Selbstabwicklung, Materiallisten, kopierbare Selbstprüfungsvorlagen und Hinweise zur Vermeidung von Rückläufern |
+| `search_startup_cases` | Praxisbeispiele für KI-Startups abrufen | `topic?`, `keyword?`, `limit?` | Bündelt Berichte aus der Praxis zu unabhängiger Monetarisierung, kostensenkendem Engineering und Risikomanagement sowie Links zu den Originaltexten auf `/news/{slug}` |
+| `estimate_startup_plan` | Kostenrechner für das erste Jahr eines KI-Startups | `city?`, `business_model?`, `stage?`, `monthly_yi?`, `team_size?` | Vergleicht in Echtzeit die gesamten Barausgaben im ersten Jahr, die monatliche Burn-Rate, die Anzahl an Aufträgen bis zur Amortisation sowie den Referenzpool nicht garantierter Förderrichtlinien/Cloud-Kontingente zwischen regulärem und kostensparendem Weg |
 
 </details>
 
 ---
-## Nach der Installation kannst du direkt so fragen
+## Nach der Installation kannst du es direkt so fragen
 
-Die folgenden Fragen kannst du direkt in den KI-Assistenten kopieren, der bereits mit Mozhenzhen Skill / MCP verbunden ist:
+Die folgenden Fragen kannst du direkt an einen KI-Assistenten kopieren, der bereits mit dem Mozhenzhen Skill / MCP verbunden ist:
 
 1. **API-Provider-Prüfung und Preisvergleich**
-   > Hilf mir, den offiziellen Referenzpreis von `Claude Opus 4.6` herauszufinden. Welche API-Provider haben in den letzten 30 Tagen bei Mozhenzhen die Prüfung bestanden und bieten einen niedrigeren tatsächlichen Preis? Bitte mit Links zu den Originalseiten.
+   > Hilf mir herauszufinden, wie hoch der offizielle Referenzpreis von `Claude Opus 4.6` ist? Welche der API-Provider, die in den letzten 30 Tagen bei Mozhenzhen geprüft wurden, haben einen niedrigeren tatsächlichen Preis, mit Link zur Originalseite.
 2. **Prüfen, ob der aktuelle Kanal zu teuer ist**
-   > Ich nutze `Claude Sonnet 4.6` bei einem API-Provider. Bitte prüfe die Prüfaufzeichnungen dieses Anbieters der letzten 30 Tage und finde heraus, ob mein aktueller Preis zu hoch ist.
-3. **Monatliche Coding-Tarife auswählen**
-   > Mein Monatsbudget liegt unter 100 Yuan, ich benötige Unterstützung für den Direktkauf in China, und mein monatlicher Verbrauch beträgt etwa 500 Millionen Token (bei 95 % Cache-Trefferquote). Hilf mir, einige günstige KI-Coding-Tarife auszuwählen.
+   > Ich nutze `Claude Sonnet 4.6` bei einem API-Provider. Hilf mir, die Prüfprotokolle dieses Anbieters der letzten 30 Tage abzugleichen, und teste nebenbei, ob mein aktueller Preis zu hoch ist.
+3. **Monatspaket fürs Programmieren auswählen**
+   > Mein Monatsbudget liegt unter 100 Yuan, ich brauche Direktkauf aus dem Inland und verbrauche etwa 500 Millionen Token pro Monat (bei 95 % Cache-Trefferrate). Hilf mir, ein paar lohnende KI-Programmierpakete auszuwählen.
 4. **Heutige kostenlose API-Kontingente und Gratis-Relays finden**
-   > Welche offiziellen kostenlosen KI-Kontingente mit API-Unterstützung gibt es heute? Hilf mir außerdem, einige kostenlose Gratis-Relays zu finden, die noch offen für Registrierungen sind.
-5. **KI-Startup-Kostenrechnung und kostenlose Rechenleistung großer Anbieter**
-   > Ich baue allein in Hangzhou ein KI-SaaS auf. Hilf mir mit Mozhenzhen, die Erstjahreskosten zu berechnen, die OPC-Rechenleistungsgutscheine von Peking/Hangzhou/Wuhan zu vergleichen und die Cloud-Kontingente großer Anbieter ohne Eigenkapital aufzulisten, die ein selbstfinanziertes Team direkt beantragen kann.
+   > Welche offiziellen kostenlosen KI-Kontingente mit API-Zugriff kann man heute bekommen? Suche mir nebenbei ein paar Gratis-Relays, die noch offen für Registrierungen sind.
+5. **Kostenrechnung für KI-Startups und kostenlose Rechenleistung von Großkonzernen**
+   > Ich baue allein in Hangzhou ein KI-SaaS auf. Hilf mir, mit Mozhenzhen die Erstjahreskosten zu berechnen, die OPC-Rechenleistungsgutschein-Politik von Peking/Hangzhou/Wuhan zu vergleichen und die Cloud-Kontingente von Großkonzernen ohne Eigenkapitalbeteiligung aufzulisten, die ein selbstfinanziertes Team direkt beantragen kann.
 
 ---
 
-## Datenschutzgrenzen, Prüfmethodik und Synchronisierungshinweise
+## Datenschutzgrenzen, Prüfungsmaßstab und Synchronisierungshinweise
 
-- **Zero-Credential-Grenze**: Dieses Repository und das öffentliche MCP fordern niemals deinen API-Key, Token oder dein Kontopasswort an. Wenn du die Schnittstelle eines bestimmten API-Providers testen möchtest, gehe bitte direkt zur Webseite [Mozhenzhen Modellprüfung](https://mozhenzhen.com/de/verify) oder nutze das unabhängige Open-Source-Kommandozeilentool [`mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli).
-- **Objektive Prüfmethodik**: Die Mozhenzhen-Prüfung basiert auf **mehreren unabhängigen Stichproben** im Vergleich zu **offiziellen Referenzproben**. Die Ergebnisse unterscheiden strikt zwischen „keine Prüfstichprobe vorhanden", „nicht feststellbar" und „Identitätsabweichung". Bei „Identitätsabweichung" werden nur die öffentlichen Ergebnisse wahrheitsgemäß dargestellt, ohne unbegründete Vermutungen über das zugrunde liegende Modell anzustellen, und es werden keine Latenz- oder Stabilitätsbewertungen der API-Provider veröffentlicht. Preisvergleichsinformationen zu Hongkong, Macau und Taiwan werden durchgängig als Regionen Chinas ausgewiesen.
-- **Automatische Synchronisierung**: [`skills/mozhenzhen/SKILL.md`](../../skills/mozhenzhen/SKILL.md) synchronisiert täglich automatisch über `.github/workflows/sync-skill.yml` von der offiziellen Quelle `https://mozhenzhen.com/SKILL.md` (keine Commits bei unveränderten Daten). Das Repository behält nur eine einzige Skill-Datei im Standardpfad, um eine saubere und konfliktfreie Installation von `npx skills add mozhenzhen/mozhenzhen-skill` zu gewährleisten.
+- **Zero-Credential-Grenze**: Dieses Repository und das öffentliche MCP verlangen niemals deinen API Key, Token oder Kontopasswort. Wenn du die Schnittstelle eines API-Providers testen möchtest, gehe bitte direkt zur Webseite [Mozhenzhen Modellprüfung](https://mozhenzhen.com/de/verify) oder nutze das eigenständige Open-Source-Kommandozeilentool [`mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli).
+- **Objektiver Prüfungsmaßstab**: Die Mozhenzhen-Prüfung basiert auf **mehreren unabhängigen Stichproben** im Vergleich zu **offiziellen Referenz-Baselines**. Die Ergebnisse unterscheiden strikt zwischen „noch keine Prüfstichprobe", „nicht beurteilbar" und „Identitätsabweichung". Bei einer „Identitätsabweichung" wird nur die öffentliche Schlussfolgerung wahrheitsgemäß dargestellt, ohne unbegründete Vermutungen über das zugrunde liegende Modell anzustellen, und es werden auch keine Latenz- oder Stabilitätsbewertungen von API-Providern öffentlich gezeigt. Preisvergleiche mit Bezug zu Hongkong, Macau und Taiwan werden durchgängig gemäß der regionalen Zuordnung Chinas gekennzeichnet.
+- **Automatischer Synchronisierungsmechanismus**: [`skills/mozhenzhen/SKILL.md`](../../skills/mozhenzhen/SKILL.md) synchronisiert täglich über `.github/workflows/sync-skill.yml` automatisch von der offiziellen Quelle `https://mozhenzhen.com/SKILL.md` (keine Commits ohne Änderungen). Das Repository behält nur eine einzige Skill-Datei im Standardpfad, damit die Installation von `npx skills add mozhenzhen/mozhenzhen-skill` sauber und konfliktfrei bleibt.
 
 ---
 
 ## Mozhenzhen Open-Source-Ökosystem
 
-| Repository / Einstieg | Ausrichtung | Anwendungsfall |
+| Repository / Einstieg | Positionierung | Anwendungsszenario |
 | :--- | :--- | :--- |
-| **[`mozhenzhen/mozhenzhen`](https://github.com/mozhenzhen)** | Marken-Homepage | Schneller Überblick über die Funktionen der gesamten Mozhenzhen-Website, aktuelle Datenumfänge und Kooperationszugänge für Open-Source-Partner |
-| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | Täglich synchronisiertes öffentliches Preisvergleichs-Daten-Repository | Einsicht in oder Zitieren von Markdown-Versionen zu Coding-Tarifvergleichen, Gratis-Kontingenten, Gratis-Relays, Cloud-Förderprogrammen großer Anbieter und globalen offiziellen Abonnementpreisen |
-| **[`mozhenzhen/mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli)** | Abhängigkeitsfreies Kommandozeilen-Prüftool | Modellprüfung, verdeckte Eingabe- und Cache-Abrechnungsdiagnose sowie direkter Vergleich zweier Anbieter nebeneinander mit einem Befehl im Terminal |
-| **[`mozhenzhen.com/ai-assistant`](https://mozhenzhen.com/de/ai-assistant)** | Grafischer Zugang und Online-Testlauf | Live-MCP-Abfragen ohne Installation online ausprobieren und bebilderte Schritte für verschiedene Clients ansehen |
+| **[`mozhenzhen/mozhenzhen`](https://github.com/mozhenzhen)** | Marken-Homepage | Schneller Überblick über die Funktionen der gesamten Mozhenzhen-Seite, den Umfang der Echtzeitdaten und den Einstieg für Open-Source-Partner-Kooperationen |
+| **[`mozhenzhen/ai-pricing-and-free-quota`](https://github.com/mozhenzhen/ai-pricing-and-free-quota)** | Täglich synchronisiertes öffentliches Preisvergleichs-Daten-Repository | Markdown-Versionen von Programmierpaket-Preisvergleichen, Gratis-Kontingenten, Gratis-Relays, Cloud-Förderprogrammen von Großkonzernen und globalen offiziellen Abopreisen einsehen oder zitieren |
+| **[`mozhenzhen/mozhenzhen-cli`](https://github.com/mozhenzhen/mozhenzhen-cli)** | Abhängigkeitsfreies Kommandozeilen-Prüftool | Mit einer Zeile im Terminal eine Modellprüfung starten, verdeckte Eingaben und Cache-Abrechnungs-Checks sowie einen Side-by-Side-Vergleich zweier Anbieter durchführen |
+| **[`mozhenzhen.com/ai-assistant`](https://mozhenzhen.com/de/ai-assistant)** | Grafische Einbindung und Online-Testlauf | Ohne Installation Echtzeit-MCP-Abfragen online erleben und bebilderte Anleitungsschritte für verschiedene Clients ansehen |
 
 ---
 
 ## Mitwirken und Open-Source-Lizenz
 
-- Wenn du Dokumentationsfehler entdeckst, Änderungen bei der Client-Integration bemerkst oder Übersetzungen ergänzen möchtest: Lies bitte die [Beitragsrichtlinien](../../CONTRIBUTING.md) oder reiche ein [Feedback-Issue](../../.github/ISSUE_TEMPLATE/feedback.md) ein.
-- Zur Korrektur oder Ergänzung öffentlicher Website-Daten: Gehe bitte direkt zu [Mozhenzhen Problemmeldung](https://mozhenzhen.com/de/feedback).
-- Der Code und die Dokumentation dieses Repositories sind unter der [MIT License](../../LICENSE) Open Source.
+- Wenn du Dokumentationsfehler findest, Änderungen bei der Client-Anbindung bemerkst oder Übersetzungen ergänzen möchtest: Lies bitte die [Beitragsrichtlinien](../../CONTRIBUTING.md) oder reiche ein [Feedback-Issue](../../.github/ISSUE_TEMPLATE/feedback.md) ein.
+- Zur Korrektur oder Ergänzung öffentlicher Daten der Website: Gehe bitte direkt zu [Mozhenzhen Problemfeedback](https://mozhenzhen.com/de/feedback).
+- Code und Dokumentation dieses Repositorys sind unter der [MIT License](../../LICENSE) quelloffen.
