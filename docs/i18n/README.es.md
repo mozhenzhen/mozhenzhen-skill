@@ -52,9 +52,11 @@
 
 ## Entiéndelo en 3 segundos: qué puede consultar la IA por ti tras la instalación
 
+> **Datos al · 2026-12-23** · [Tablas actualizadas a diario](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data)
+
 | Verificación de modelos y comparación de Proveedores API | Planes y Suscripciones oficiales globales | Cuotas gratuitas diarias y Relays gratuitos | Startups IA y apoyo de cómputo |
 | :--- | :--- | :--- | :--- |
-| Cubre **10,900+** Proveedores API y **1,300+** fichas públicas de modelos. Revisa los registros de verificación de los últimos 30 días, el precio oficial frente al precio real pagado al Proveedor API y el precio con caché, para determinar si el canal actual resulta caro. | Compara **141** planes mensuales y de programación a la venta (calculados según presupuesto, uso mensual y tasas de acierto de caché del 0 %/50 %/95 %/99 %), y compara horizontalmente los precios de Suscripciones oficiales y Gift cards en distintas regiones del mundo. | Obtiene en tiempo real **124** cuotas oficiales gratuitas de IA y **102** Relays gratuitos, con ciclo de actualización, modelos disponibles, fechas de verificación y vencimiento, y el enlace oficial de acceso. | Incluye **30** créditos de nube para startups sin participación accionaria de grandes tecnológicas, **6,900+** herramientas de Software IA, **22** guías para tramitar habilitaciones de startup, parques con políticas OPC en todo el país y una calculadora de costes del primer año. |
+| Cubre **10,900+** Proveedores API y **1,300+** fichas públicas de modelos. Revisa los registros de verificación de los últimos 30 días, el precio oficial frente al precio real pagado al Proveedor API y el precio con caché, para determinar si el canal actual resulta caro. | Compara **143** planes mensuales y de programación a la venta (calculados según presupuesto, uso mensual y tasas de acierto de caché del 0 %/50 %/95 %/99 %), y compara horizontalmente los precios de Suscripciones oficiales y Gift cards en distintas regiones del mundo. | Consulta **124** cuotas oficiales gratuitas de IA y **103** Relays gratuitos, con ciclo de actualización, modelos disponibles, fechas de verificación y vencimiento, y el enlace oficial de acceso. | Incluye **30** créditos de nube para startups sin participación accionaria de grandes tecnológicas, **6,900+** herramientas de Software IA, **22** guías para tramitar habilitaciones de startup, parques con políticas OPC en todo el país y una calculadora de costes del primer año. |
 
 ---
 

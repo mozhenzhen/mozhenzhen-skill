@@ -52,9 +52,11 @@
 
 ## Hiểu trong 3 giây: sau khi cài đặt, AI có thể giúp bạn tra cứu trực tiếp những gì
 
+> **Dữ liệu ngày · 2026-12-23** · [Bảng dữ liệu cập nhật hằng ngày](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data)
+
 | Kiểm định mô hình và so sánh giá nhà cung cấp API | Gói cước và đăng ký chính thức toàn cầu | Ưu đãi miễn phí hàng ngày và Relay miễn phí | Khởi nghiệp AI và hỗ trợ tài nguyên tính toán |
 | :--- | :--- | :--- | :--- |
-| Bao phủ **10.900+** nhà cung cấp API và **1.300+** hồ sơ mô hình công khai. Kiểm tra hồ sơ kiểm định mô hình 30 ngày gần nhất, giá chính thức so với giá thực trả của nhà cung cấp API và giá cache, giúp đánh giá liệu kênh hiện tại có mua đắt hay không. | So sánh **141** gói cước theo tháng và gói lập trình đang bán (tính theo ngân sách, mức dùng hàng tháng và tỷ lệ trúng cache 0%/50%/95%/99%), so sánh chéo giá đăng ký chính thức và thẻ quà tặng tại các khu vực trên toàn cầu. | Truy xuất theo thời gian thực **124** ưu đãi AI miễn phí chính thức và **102** Relay miễn phí, kèm chu kỳ làm mới, mô hình khả dụng, ngày xác minh và ngày hết hạn cùng cổng nhận chính thức. | Bao gồm **30** ưu đãi cloud khởi nghiệp không lấy cổ phần từ các ông lớn công nghệ, **6.900+** phần mềm AI trong hộp công cụ, **22** bài hướng dẫn xử lý tư cách khởi nghiệp, chính sách khu công nghiệp OPC toàn quốc và công cụ tính chi phí năm đầu. |
+| Bao phủ **10.900+** nhà cung cấp API và **1.300+** hồ sơ mô hình công khai. Kiểm tra hồ sơ kiểm định mô hình 30 ngày gần nhất, giá chính thức so với giá thực trả của nhà cung cấp API và giá cache, giúp đánh giá liệu kênh hiện tại có mua đắt hay không. | So sánh **143** gói cước theo tháng và gói lập trình đang bán (tính theo ngân sách, mức dùng hàng tháng và tỷ lệ trúng cache 0%/50%/95%/99%), so sánh chéo giá đăng ký chính thức và thẻ quà tặng tại các khu vực trên toàn cầu. | Tra cứu **124** ưu đãi AI miễn phí chính thức và **103** Relay miễn phí, kèm chu kỳ làm mới, mô hình khả dụng, ngày xác minh và ngày hết hạn cùng cổng nhận chính thức. | Bao gồm **30** ưu đãi cloud khởi nghiệp không lấy cổ phần từ các ông lớn công nghệ, **6.900+** phần mềm AI trong hộp công cụ, **22** bài hướng dẫn xử lý tư cách khởi nghiệp, chính sách khu công nghiệp OPC toàn quốc và công cụ tính chi phí năm đầu. |
 
 ---
 

@@ -52,9 +52,11 @@
 
 ## Pahami dalam 3 detik: apa yang bisa langsung dicek AI untuk Anda setelah dipasang
 
+> **Data per · 2026-12-23** · [Tabel yang diperbarui setiap hari](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data)
+
 | Uji keaslian model dan perbandingan Penyedia API | Paket dan Langganan resmi global | Kuota gratis harian dan Relay gratis | Startup AI dan dukungan komputasi |
 | :--- | :--- | :--- | :--- |
-| Mencakup **10,900+** Penyedia API dan **1,300+** arsip model publik. Periksa catatan uji keaslian 30 hari terakhir, harga resmi vs harga aktual Penyedia API dan harga cache, untuk menilai apakah channel saat ini terlalu mahal. | Bandingkan **141** paket bulanan dan paket coding yang dijual (dihitung berdasarkan anggaran, pemakaian bulanan, dan rasio cache hit 0%/50%/95%/99%), serta bandingkan harga Langganan resmi dan Gift Card di berbagai region global. | Ambil secara real-time **124** kuota AI gratis resmi dan **102** Relay gratis, lengkap dengan siklus pembaruan, model yang tersedia, tanggal verifikasi dan tenggat, serta tautan klaim resmi. | Mencakup **30** kredit cloud startup tanpa ekuitas dari perusahaan besar, **6,900+** Aplikasi AI dalam toolbox, **22** panduan pengurusan kualifikasi startup, kawasan kebijakan OPC nasional, dan kalkulator biaya tahun pertama. |
+| Mencakup **10,900+** Penyedia API dan **1,300+** arsip model publik. Periksa catatan uji keaslian 30 hari terakhir, harga resmi vs harga aktual Penyedia API dan harga cache, untuk menilai apakah channel saat ini terlalu mahal. | Bandingkan **143** paket bulanan dan paket coding yang dijual (dihitung berdasarkan anggaran, pemakaian bulanan, dan rasio cache hit 0%/50%/95%/99%), serta bandingkan harga Langganan resmi dan Gift Card di berbagai region global. | Lihat **124** kuota AI gratis resmi dan **103** Relay gratis, lengkap dengan siklus pembaruan, model yang tersedia, tanggal verifikasi dan tenggat, serta tautan klaim resmi. | Mencakup **30** kredit cloud startup tanpa ekuitas dari perusahaan besar, **6,900+** Aplikasi AI dalam toolbox, **22** panduan pengurusan kualifikasi startup, kawasan kebijakan OPC nasional, dan kalkulator biaya tahun pertama. |
 
 ---
 

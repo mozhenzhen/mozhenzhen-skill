@@ -52,9 +52,11 @@
 
 ## In 3 Sekunden verstanden: Was deine KI nach der Installation direkt für dich nachschlagen kann
 
+> **Stand · 2026-12-23** · [Täglich aktualisierte Tabellen](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data)
+
 | Modellprüfung & API-Provider-Vergleich | Tarife & offizielle Abos weltweit | Tägliche KI-Gratisangebote & Gratis-Relays | KI-Startups & Rechenleistungsförderung |
 | :--- | :--- | :--- | :--- |
-| Deckt **10.900+** API-Provider und **1.300+** öffentliche Modellprofile ab. Prüft die Modellprüfungsaufzeichnungen der letzten 30 Tage, offizielle Preise vs. tatsächlich gezahlte API-Provider-Preise und Cache-Preise und zeigt, ob der aktuelle Kanal zu teuer ist. | Vergleicht **141** im Verkauf befindliche Monats- und Coding-Tarife (Berechnung nach Budget, monatlichem Verbrauch und Cache-Trefferquoten von 0 %/50 %/95 %/99 %) und stellt offizielle Abos sowie Gutscheinpreise in Regionen weltweit gegenüber. | Ruft in Echtzeit **124** offizielle kostenlose KI-Kontingente und **102** kostenlose Gratis-Relays ab, inklusive Aktualisierungszyklus, verfügbarer Modelle, Prüf- und Ablaufdatum sowie offiziellem Bezugslink. | Umfasst **30** Cloud-Guthaben ohne Equity-Beteiligung großer Anbieter für Startups, **6.900+** KI-Software-Toolboxen, **22** Leitfäden zur Beantragung von Startup-Qualifikationen, landesweite OPC-Politikparks und einen Erstjahreskosten-Rechner. |
+| Deckt **10.900+** API-Provider und **1.300+** öffentliche Modellprofile ab. Prüft die Modellprüfungsaufzeichnungen der letzten 30 Tage, offizielle Preise vs. tatsächlich gezahlte API-Provider-Preise und Cache-Preise und zeigt, ob der aktuelle Kanal zu teuer ist. | Vergleicht **143** im Verkauf befindliche Monats- und Coding-Tarife (Berechnung nach Budget, monatlichem Verbrauch und Cache-Trefferquoten von 0 %/50 %/95 %/99 %) und stellt offizielle Abos sowie Gutscheinpreise in Regionen weltweit gegenüber. | Ruft **124** offizielle kostenlose KI-Kontingente und **103** kostenlose Gratis-Relays ab, inklusive Aktualisierungszyklus, verfügbarer Modelle, Prüf- und Ablaufdatum sowie offiziellem Bezugslink. | Umfasst **30** Cloud-Guthaben ohne Equity-Beteiligung großer Anbieter für Startups, **6.900+** KI-Software-Toolboxen, **22** Leitfäden zur Beantragung von Startup-Qualifikationen, landesweite OPC-Politikparks und einen Erstjahreskosten-Rechner. |
 
 ---
 

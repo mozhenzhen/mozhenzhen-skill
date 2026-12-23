@@ -52,9 +52,11 @@
 
 ## Understand in 3 seconds: what your AI can check for you after installation
 
+> **Snapshot · 2026-12-23** · [Daily data tables](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data)
+
 | Verification and API relay price comparison | Plans and global official subscriptions | Daily free quotas and free relays | AI Startup and compute support |
 | :--- | :--- | :--- | :--- |
-| Covers **10,900+** API relay providers and **1,300+** public model profiles. Checks verification records from the past 30 days, official price vs API relay actual paid price and cached price, and helps determine whether the current channel is overpriced. | Compares **141** on-sale monthly and coding plans (calculated by budget, monthly usage, and 0%/50%/95%/99% cache hit rates), and cross-compares official subscription and gift card prices across global regions. | Retrieves in real time **124** official free AI quotas and **102** free relays, with refresh cycles, available models, verification and expiration dates, and official claim entry points. | Covers **30** no-equity startup cloud credits from major cloud providers, a **6,900+** AI software toolbox, **22** guides on handling startup qualifications, and a nationwide OPC policy park and first-year cost calculator. |
+| Covers **10,900+** API relay providers and **1,300+** public model profiles. Checks verification records from the past 30 days, official price vs API relay actual paid price and cached price, and helps determine whether the current channel is overpriced. | Compares **143** on-sale monthly and coding plans (calculated by budget, monthly usage, and 0%/50%/95%/99% cache hit rates), and cross-compares official subscription and gift card prices across global regions. | Lists **124** official free AI quotas and **103** free relays, with refresh cycles, available models, verification and expiration dates, and official claim entry points. | Covers **30** no-equity startup cloud credits from major cloud providers, a **6,900+** AI software toolbox, **22** guides on handling startup qualifications, and a nationwide OPC policy park and first-year cost calculator. |
 
 ---
 

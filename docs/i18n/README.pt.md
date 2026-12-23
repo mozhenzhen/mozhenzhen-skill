@@ -52,9 +52,11 @@
 
 ## Entenda em 3 segundos: o que a IA pode consultar diretamente para você após a instalação
 
+> **Dados de · 2026-12-23** · [Tabelas atualizadas diariamente](https://github.com/mozhenzhen/ai-pricing-and-free-quota/tree/main/data)
+
 | Verificação e comparação de provedores de API | Planos e assinaturas oficiais globais | Cotas gratuitas diárias e relays gratuitos | Startups de IA e incentivos de computação |
 | :--- | :--- | :--- | :--- |
-| Cobre **10,900+** provedores de API e **1,300+** perfis públicos de modelos. Verifica registros de verificação dos últimos 30 dias, preço oficial vs. preço efetivamente pago no provedor de API e preço com cache, para avaliar se o canal atual está caro. | Compara **141** planos mensais e planos de programação à venda (calculados por orçamento, uso mensal e taxas de acerto de cache de 0%/50%/95%/99%), com comparação entre assinaturas oficiais e preços de gift cards em diferentes regiões do mundo. | Obtém em tempo real **124** cotas oficiais gratuitas de IA e **102** relays gratuitos, com ciclo de atualização, modelos disponíveis, datas de verificação e expiração e link oficial para resgate. | Abrange **30** cotas de nuvem para startups sem equity de grandes empresas, **6,900+** apps de IA na caixa de ferramentas, **22** guias para obtenção de qualificações de startup, polos de políticas OPC em todo o país e uma calculadora de custos do primeiro ano. |
+| Cobre **10,900+** provedores de API e **1,300+** perfis públicos de modelos. Verifica registros de verificação dos últimos 30 dias, preço oficial vs. preço efetivamente pago no provedor de API e preço com cache, para avaliar se o canal atual está caro. | Compara **143** planos mensais e planos de programação à venda (calculados por orçamento, uso mensal e taxas de acerto de cache de 0%/50%/95%/99%), com comparação entre assinaturas oficiais e preços de gift cards em diferentes regiões do mundo. | Consulta **124** cotas oficiais gratuitas de IA e **103** relays gratuitos, com ciclo de atualização, modelos disponíveis, datas de verificação e expiração e link oficial para resgate. | Abrange **30** cotas de nuvem para startups sem equity de grandes empresas, **6,900+** apps de IA na caixa de ferramentas, **22** guias para obtenção de qualificações de startup, polos de políticas OPC em todo o país e uma calculadora de custos do primeiro ano. |
 
 ---
 
